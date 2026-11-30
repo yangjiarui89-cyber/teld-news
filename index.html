@@ -6,7 +6,6 @@
 <title>特来电 · 测试工作台 | TELD Test Hub</title>
 <style>
 :root{
-  /* 特来电蓝 + 白 */
   --brand:#0067bd; --brand-deep:#004e94; --brand-light:#2b9bea; --energy:#ff8a1f; --green:#00b389;
   --bg:#eef5fd; --card:#ffffff; --line:#d9e8f8; --text:#12283f; --muted:#6d87a3;
   --soft:#f2f8ff; --shadow:0 3px 14px rgba(0,80,160,.08); --radius:14px;
@@ -46,7 +45,6 @@ button{cursor:pointer}
 .tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:20px;background:var(--soft);color:var(--muted);border:1px solid var(--line)}
 .tag.hot{background:rgba(0,103,189,.10);color:var(--brand-deep);border-color:rgba(0,103,189,.26)}
 
-/* 顶栏 · 特来电蓝 */
 .topbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:11px 16px;margin-bottom:12px;
   background:var(--topbar-bg);border-color:transparent;color:var(--topbar-fg);
   box-shadow:0 6px 18px rgba(0,80,160,.18)}
@@ -71,7 +69,6 @@ button{cursor:pointer}
 .topbar .btn.primary{background:#fff;border-color:#fff;color:var(--brand)}
 .topbar .btn.primary:hover{background:#eaf5ff;color:var(--brand-deep)}
 
-/* 搜索 · 页面最醒目的主操作区 */
 .searchbar{padding:13px 16px;display:flex;gap:12px;align-items:center;margin-bottom:12px;position:relative;
   background:linear-gradient(100deg,#ffffff 0%,#f4faff 100%);
   border:2px solid var(--brand);box-shadow:0 5px 18px rgba(0,103,189,.14)}
@@ -96,19 +93,15 @@ button{cursor:pointer}
 .suggest-item .si-g{margin-left:auto;font-size:11px;color:var(--muted)}
 .suggest-tip{padding:8px 13px;font-size:11px;color:var(--muted);background:var(--soft)}
 
-/* 布局：搜索 → 左快捷入口 / 右今日计划 → 每日早报 */
 .stack{display:flex;flex-direction:column;gap:12px}
 .grid2{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(280px,.9fr);gap:12px;align-items:stretch}
-/* 两块固定等高、齐平；内部列表各自滚动，内容再多也不撑破版面 */
 .grid2>.card{height:430px;display:flex;flex-direction:column;min-height:0}
 .grid2>.card>.link-body,.grid2>.card>.plan-list{flex:1;min-height:0;max-height:none;overflow-y:auto}
 .grid2>.card>.link-body{display:flex;flex-direction:column}
 .grid2>.card>.history{flex:none}
-/* 常见笔记本 / 分屏 / 缩放 125% 都保持左右并排；仅手机级极窄屏才上下堆叠 */
 @media(max-width:680px){.grid2{grid-template-columns:1fr}.grid2>.card{height:auto}}
 .nine-grid{flex:1;grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:repeat(3,minmax(0,1fr));gap:10px}
 .nine-grid .link-item{height:auto;min-height:46px}
-/* AI 分类：小格密排，一屏放更多工具 */
 .ai-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-auto-rows:44px;gap:7px;flex:none}
 .ai-grid .link-item{padding:5px 7px;gap:6px;border-radius:8px}
 .ai-grid .link-item:hover{transform:translateY(-1px)}
@@ -123,13 +116,11 @@ button{cursor:pointer}
 @media(max-width:640px){.nine-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:none}}
 @media(max-width:1080px){.clock-box,.weather-box{border-left:0;padding-left:0}}
 
-/* 真实网站 favicon（多源回退，最终回退到 emoji） */
 .fi{width:20px;height:20px;flex:none;object-fit:contain;border-radius:4px;background:#fff}
 .fi-fb{width:20px;height:20px;flex:none;display:inline-flex;align-items:center;justify-content:center;font-size:13px;line-height:1}
 .fi-sm{width:16px;height:16px;border-radius:3px}
 .fi-fb.fi-sm{width:16px;height:16px;font-size:11px}
 
-/* 早报 · 双栏新闻 */
 .report-body{padding:0 16px 16px}
 .report-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
 .report-cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -165,9 +156,7 @@ button{cursor:pointer}
 .nrow.stale.soft{background:#eef6fe;border-color:#c8dff5}
 .nrow.stale.soft .ni{background:var(--brand)}
 .nrow.stale.soft .nt,.nrow.stale.soft .nm,.nrow.stale.soft .nm b{color:#0a4d86}
-.nm .via{color:var(--brand);font-weight:600;margin-left:6px}
 
-/* 今日计划 */
 .plan-top{padding:0 16px 10px}
 .prog-wrap{display:flex;align-items:center;gap:12px}
 .prog-num{font-size:26px;font-weight:700;color:var(--brand);font-variant-numeric:tabular-nums;min-width:62px}
@@ -203,12 +192,10 @@ button{cursor:pointer}
 .hbar i.has{background:linear-gradient(180deg,var(--brand-deep),var(--brand-light));border-color:transparent}
 .hbar span{font-size:9.5px;color:var(--muted)}
 
-/* 分类 Tab（快捷入口） */
 .tabs{display:flex;gap:6px;padding:0 16px 10px;flex-wrap:wrap}
 .tab{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:20px;padding:4px 11px;font-size:12px}
 .tab.active{background:var(--brand);border-color:var(--brand);color:#fff}
 
-/* 快捷方式 */
 .link-body{padding:0 16px 16px;overflow-y:auto;scrollbar-width:thin}
 .link-body::-webkit-scrollbar{width:7px}
 .link-body::-webkit-scrollbar-thumb{background:#c7dcf1;border-radius:8px}
@@ -230,13 +217,11 @@ button{cursor:pointer}
 .fav-empty{font-size:12.5px;color:var(--muted);line-height:1.9;padding:28px 2px 20px}
 .fav-empty b{color:var(--brand)}
 
-/* 工具箱入口 */
 .tool-quick{padding:0 16px 16px;display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
 .tool-quick button{border:1px solid var(--line);background:var(--soft);color:var(--text);border-radius:9px;padding:9px 4px;font-size:11.5px;text-align:center}
 .tool-quick button:hover{border-color:var(--brand);color:var(--brand)}
 .tool-quick button b{display:block;font-size:16px;margin-bottom:2px}
 
-/* 弹窗 */
 .mask{position:fixed;inset:0;background:rgba(8,18,34,.55);z-index:60;display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(2px)}
 .mask.show{display:flex}
 .modal{background:var(--card);border:1px solid var(--line);border-radius:16px;width:min(860px,100%);max-height:86vh;display:flex;flex-direction:column;box-shadow:0 22px 60px rgba(0,0,0,.28)}
@@ -264,7 +249,6 @@ button{cursor:pointer}
 .set-item>span{font-size:12px;color:var(--muted)}
 .set-item input[type=text],.set-item input[type=time],.set-item input[type=number],.set-item select{border:1px solid var(--line);background:var(--soft);color:var(--text);border-radius:8px;padding:7px 9px;outline:0;width:100%}
 .set-section{font-size:12px;font-weight:650;color:var(--brand);margin:18px 0 8px;border-bottom:1px solid var(--line);padding-bottom:5px}
-/* 快捷入口管理：左分类 / 右网址 */
 .mgr{display:grid;grid-template-columns:210px 1fr;gap:16px;min-height:330px}
 @media(max-width:720px){.mgr{grid-template-columns:1fr}.mgr-l{border-right:0;border-bottom:1px solid var(--line);padding-bottom:12px}}
 .mgr-l{border-right:1px solid var(--line);padding-right:12px;display:flex;flex-direction:column;gap:6px}
@@ -298,7 +282,6 @@ table.cfg td{padding:6px 4px;border-bottom:1px dashed var(--line)}
 <body>
 <div class="wrap">
 
-  <!-- 顶栏：Logo / 时间 / 天气定位 / 操作 -->
   <header class="card topbar">
     <div class="brand">
       <a class="logo-box" id="logoBox" href="https://www.teld.cn/" target="_blank" rel="noopener noreferrer" title="点击打开特来电官网（新标签页）"></a>
@@ -328,7 +311,6 @@ table.cfg td{padding:6px 4px;border-bottom:1px dashed var(--line)}
     </div>
   </header>
 
-  <!-- 搜网页 -->
   <section class="card searchbar">
     <div class="s-label"><b>搜网页</b><span>全网检索</span></div>
     <span class="s-ico">🔍</span>
@@ -340,7 +322,6 @@ table.cfg td{padding:6px 4px;border-bottom:1px dashed var(--line)}
 
   <div class="stack">
     <div class="grid2">
-      <!-- 左：快捷入口 -->
       <section class="card">
         <div class="card-h">
           <h2>🔗 快捷入口</h2>
@@ -352,7 +333,6 @@ table.cfg td{padding:6px 4px;border-bottom:1px dashed var(--line)}
         <div class="link-body" id="linkBody"></div>
       </section>
 
-      <!-- 右：待办计划（可切换日期，提前排明天 / 下周一） -->
       <section class="card">
         <div class="card-h">
           <h2>✅ 待办计划</h2><span class="sub" id="planDateLabel"></span>
@@ -385,7 +365,6 @@ table.cfg td{padding:6px 4px;border-bottom:1px dashed var(--line)}
       </section>
     </div>
 
-    <!-- 每日早报：整行双栏，打开即完整呈现 -->
     <section class="card" id="reportCard">
       <div class="card-h">
         <h2>📰 每日早报</h2><span class="sub" id="reportSub"></span>
@@ -397,7 +376,6 @@ table.cfg td{padding:6px 4px;border-bottom:1px dashed var(--line)}
   </div>
 </div>
 
-<!-- 通用弹窗 -->
 <div class="mask" id="mask">
   <div class="modal">
     <div class="modal-h"><b id="modalTitle">标题</b><div class="spacer"></div><button class="close-x" id="modalClose">×</button></div>
@@ -407,12 +385,10 @@ table.cfg td{padding:6px 4px;border-bottom:1px dashed var(--line)}
 <div class="toast" id="toast"></div>
 
 <script>
-/* ============ 基础工具 ============ */
 const LS='teld_hub_v1';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>{try{const x=new URL(u,location.href);return /^https?:$/.test(x.protocol)?x.href:''}catch(e){return ''}};
-// 表单专用：必须显式以 http(s):// 开头，避免空串被 URL() 解析成当前页面自身
 const inputUrl=v=>{const s=String(v||'').trim();return /^https?:\/\//i.test(s)?(safeUrl(s)||''):''};
 const pad=n=>String(n).padStart(2,'0');
 const dkey=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
@@ -420,7 +396,6 @@ const today=()=>dkey(new Date());
 const weekCN=['日','一','二','三','四','五','六'];
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),1900)}
 function store(){try{localStorage.setItem(LS,JSON.stringify(state))}catch(e){/* 预览沙箱禁用 localStorage 时静默降级 */}}
-/* ============ 预览容器检测 ============ */
 const IN_FRAME=(()=>{try{return window.self!==window.top}catch(e){return true}})();
 function showFrameTip(){
   if(!IN_FRAME)return;
@@ -431,27 +406,20 @@ function showFrameTip(){
   d.querySelector('.ft-x').onclick=()=>d.remove();
 }
 
-/* ============ 链接打开：只开新标签页，绝不替换当前页面 ============ */
 function openAttrs(){return 'target="_blank" rel="noopener noreferrer"'}
 function openWin(u){
   const s=safeUrl(u);if(!s)return;
-  // 1) 先同步开一个空白新标签，再在标签内导航到目标。
-  //    不带 noopener（带 noopener 时 window.open 按规范返回 null，无法判断），
-  //    且「标签内导航」能绕过部分容器的 navigate-to 限制。
   try{
     const w=window.open('about:blank','_blank');
     if(w){try{w.opener=null;w.location.replace(s)}catch(e){try{w.location.href=s}catch(e2){}};return}
   }catch(e){}
-  // 2) 直接新标签（若容器允许，浏览器原生打开）
   try{window.open(s,'_blank')}catch(e){}
-  // 3) 生成真实 <a target="_blank"> 交给浏览器原生点击路径
   try{
     const a=document.createElement('a');a.href=s;a.target='_blank';a.rel='noopener noreferrer';
     a.style.display='none';document.body.appendChild(a);a.click();a.remove();
   }catch(e){}
 }
 
-/* ============ 真实网站 logo（favicon 多源回退） ============ */
 function hostOf(u){try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return ''}}
 function favHTML(u,emoji,small){
   const h=hostOf(u),cls=small?'fi fi-sm':'fi';
@@ -465,7 +433,6 @@ function favHTML(u,emoji,small){
   ];
   return `<img class="${cls}" src="${esc(chain[0])}" data-next="${esc(JSON.stringify(chain.slice(1)))}" data-fb="${esc(emoji||'🔗')}" alt="" loading="lazy">`;
 }
-// img 加载失败时依次换下一个源，全失败回退到 emoji
 document.addEventListener('error',e=>{
   const im=e.target;
   if(!im||!im.classList||!im.classList.contains('fi'))return;
@@ -477,7 +444,6 @@ document.addEventListener('error',e=>{
   if(im.parentNode)im.parentNode.replaceChild(sp,im);
 },true);
 
-/* ============ 默认数据 ============ */
 const CITIES=[
  ['北京',39.9042,116.4074],['上海',31.2304,121.4737],['青岛',36.0671,120.3826],['济南',36.6512,117.1201],
  ['深圳',22.5431,114.0579],['广州',23.1291,113.2644],['杭州',30.2741,120.1551],['成都',30.5728,104.0668],
@@ -494,10 +460,6 @@ const ENGINES=[
  ['bilibili','B站','https://search.bilibili.com/all?keyword=']
 ];
 
-// 初始种子：名称 / 图标 / [名称, 网址, 图标]，#tool:xxx 表示打开内置小工具
-// 顺序：收藏 → AI → 标准 → 认证 → 测试 → 协作 → 开发 → 邮箱
-// 标准与认证站点均为国家平台 / 行业机构官方域名，已逐条核对；AI 类用小格多放常用工具
-// 注意：这只是「初始设置」，用户在页面里改过的分类/网址存在 state.groups，不覆盖它
 const SEED_GROUPS=[
  {id:'fav',name:'收藏',icon:'⭐',items:[]},
  {id:'ai',name:'AI',icon:'🤖',items:[
@@ -558,70 +520,57 @@ const SEED_GROUPS=[
  ]}
 ];
 
-/* ============ 早报资讯：打开即完整呈现，不联网搜索 ============ */
 const FEED_PRESET={
  headline:[
-  // 只保留实测仍更新、且带可解析 pubDate 的源：
-  // 人民网要闻停在 2016、人民网社会停在 2025、IT之家 403、新华网时政/汽车无 pubDate（会被日期过滤全丢），均已剔除
   ['中新网 · 滚动','http://www.chinanews.com.cn/rss/scroll-news.xml'],
   ['中国政府网 · 政策','http://www.gov.cn/pushinfo/v150203/rss.xml']
  ],
  industry:[],
- // 电动汽车充电全产业链：电池 / 充电桩 / 充电网 / 整车 / 能源与电网 / 运营与政策，上下游通吃
  kw:'充电桩|充电站|充电设施|充电基础设施|充电网络|充电网|充电运营|充电运营商|充电模块|充电枪|充电堆|充电终端|充电量|充电负荷|充电服务|充换电|换电|超充|闪充|兆瓦|液冷|V2G|车网互动|光储充|有序充电|虚拟电厂|补能|补能网络|新能源车|新能源汽车|电动汽车|电动车|整车|动力电池|锂电池|磷酸铁锂|三元锂|固态电池|电池包|电池管理|电池回收|BMS|储能|储能电站|构网|电驱|电控|三电|功率半导体|IGBT|SiC|碳化硅|特来电|星星充电|云快充|小桔充电|新电途|蔚来|宁德时代|比亚迪|华为数字能源|华为乾崑|国家电网|南方电网|充电联盟|中国充电联盟|CCC|3C认证|碳中和|光伏|风电|绿电|电力市场|电价|电动重卡|重卡|公交电动化|能源互联网'
 };
 const ts=s=>new Date(s+'T09:00:00+08:00').getTime();
-// 内置真实条目：均为 2026 年 11 月各媒体 / 公众号公开报道，标题、链接、日期、来源可回源核验
-const WX_DAILY='http://mp.weixin.qq.com/s?src=11&timestamp=1795842544&ver=7115&signature=UOur8nK5WRdAYrHDN0FpIs8phcO9zHEkVFw-OWNasfnllmuAEyY3hdvWAg0B*aQamy*vP*GOr7MehyCaKmXC49-46wm3gxKXuVgXaiRuVq4TE75L8v7TaQpViJAGdjw5&new=1';
-const WX_CHARGE='http://mp.weixin.qq.com/s?src=11&timestamp=1795842544&ver=7115&signature=VprHW3MGhuOKL44hK2vu3FTC1Bv1dHv9La8MfvBFP4axpXUTwWlj5P78mud7c-y6QAszIS9SBo-uxhcYofDS9dsGe1IOkUEtTEDvjlDseL6ZpG-xD2pTfEg2ThyxdMja&new=1';
-const WX_SHUN='http://mp.weixin.qq.com/s?src=11&timestamp=1795842544&ver=7115&signature=hg0kwZ4tnuX8ZHjKhzk5It20TgMfDb6ZKgIHTQB*dL-DzDeLrPAZ*qFo0XL7zlPYJYkI2jv1T6rlGR2U93Q0DOakBgLKilLggPMTYRUg3EnB8VYFgM*-7c-BWYonuIEa&new=1';
-const WX_MW='http://mp.weixin.qq.com/s?src=11&timestamp=1795842544&ver=7115&signature=bCiPGd9bp8UDO8C0fesuddiygek0j*GbB3xP9OcjIYP*0DdVbIPq9UAew6l5fPWVBvyNvv9xqHOURGFzo*YD0AX82wMN5n0HlyOc1s6XGtETxNKATtfI-yNpeeYiOXYv&new=1';
-// hot 为综合权重（源站影响力 + 新鲜度 + 话题热度），仅用于左栏排序
 const SEED={
- // 今日头条只收录 2026-11-28 当日各早报 / 官网发布的要闻，均为真实标题与原文链接
  headline:[
-  {t:'国务院常务会议研究持续深化资本市场投融资综合改革，释放五大信号',u:'https://cpc.people.com.cn/BIG5/n1/2026/1127/c64094-40841752.html',src:'人民网 / 新华社',at:ts('2026-11-28'),hot:96},
-  {t:'央行发布《人民币存贷款利率管理规定》，罚息利率改由借贷双方协商确定',u:'https://www.rmzxb.com.cn/c/2026-11-27/4015637.shtml',src:'新华社 / 人民政协网',at:ts('2026-11-28'),hot:94},
-  {t:'市场监管总局集中约谈雅迪、爱玛等15家电动自行车企业，涉CCC认证全覆盖飞行检查',u:'https://m.thepaper.cn/newsDetail_forward_34575031',src:'澎湃新闻',at:ts('2026-11-28'),hot:92},
-  {t:'1—10月规模以上工业企业利润同比增长16.0%，新动能快速成长',u:'https://www.zj.chinanews.com/jzkzj/2026-11-28/detail-ihfnkmis1796919.shtml',src:'中国新闻网',at:ts('2026-11-28'),hot:90},
-  {t:'央行公布《大额存单管理办法》，个人认购起点下调至10万元',u:'https://www.zj.chinanews.com/jzkzj/2026-11-28/detail-ihfnkmis1796919.shtml',src:'中国新闻网',at:ts('2026-11-28'),hot:88},
-  {t:'安徽巢马、淮蚌、淮阜三条高铁同日开通，5个县告别不通高铁历史',u:'https://www.nra.gov.cn/xwzx/xwxx/xwlb/202611/t20261127_352428.shtml',src:'国家铁路局',at:ts('2026-11-28'),hot:86},
-  {t:'国家网信办等11部门公布《分布式数字身份互通互认应用规定》，2027年3月施行',u:'https://www.zj.chinanews.com/jzkzj/2026-11-28/detail-ihfnkmis1796919.shtml',src:'中国新闻网',at:ts('2026-11-28'),hot:84},
-  {t:'第十六届中国航展12月7日珠海举办，歼-35A、轰-6K陆续抵达',u:'https://military.cctv.com/2026/11/28/ARTIB8dtMXU5TdOTJAGK8zIf261127.shtml',src:'央视网军事',at:ts('2026-11-28'),hot:82},
-  {t:'美团三季度收入1156亿元同比增21.6%，经营溢利转正至44亿元',u:'https://www.cnfin.com/hs-lb/detail/20261128/4501639_1.html',src:'新华财经',at:ts('2026-11-28'),hot:80},
-  {t:'工信部部署新一代通信网建设，一体推进6G创新演进与算网融合',u:'https://news.qq.com/rain/a/20261127A0E0SZ00',src:'腾讯新闻',at:ts('2026-11-28'),hot:78},
-  {t:'我国发布地球大模型引擎SUICE V0.1，太空数据中心在轨试验平台同步上线',u:'https://www.zj.chinanews.com/jzkzj/2026-11-28/detail-ihfnkmis1796919.shtml',src:'中国新闻网',at:ts('2026-11-28'),hot:76},
-  {t:'有线广播电视新规施行，明确电视不得播放开机广告',u:'https://www.zj.chinanews.com/jzkzj/2026-11-28/detail-ihfnkmis1796919.shtml',src:'中国新闻网',at:ts('2026-11-28'),hot:74},
-  {t:'欧盟特别峰会未就2028—2034年多年期财政框架达成一致',u:'https://www.cnfin.com/hs-lb/detail/20261128/4501639_1.html',src:'新华社 / 新华财经',at:ts('2026-11-28'),hot:72},
-  {t:'证监会严肃查处两起编造传播证券市场误导性信息案件',u:'https://news.qq.com/rain/a/20261128A04NEF00',src:'陆家嘴财经早餐',at:ts('2026-11-28'),hot:70}
+ {t:'中国共产党如何引领中国创造发展奇迹',u:'https://www.chinanews.com.cn/ll/2026/11-30/10740147.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:96},
+ {t:'A股持续放量上涨 创业板指周一涨逾4％',u:'https://www.chinanews.com.cn/cj/2026/11-30/10740142.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:94},
+ {t:'新赛道红利，究竟有没有传导到普通人？',u:'https://www.chinanews.com.cn/cj/2026/11-30/10740144.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:92},
+ {t:'西藏举行"全国交通安全日"主题宣传活动',u:'https://www.chinanews.com.cn/sh/2026/11-30/10740139.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:90},
+ {t:'济南一高中为女足设立荣誉展馆 传承"铿锵玫瑰"精神',u:'https://www.chinanews.com.cn/ty/2026/11-30/10740141.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:88},
+ {t:'穿越符号——马里尼字形视觉艺术展在济南开展',u:'https://www.chinanews.com.cn/cul/2026/11-30/10740137.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:86},
+ {t:'泰国前总理、前国会主席高度评价华侨华人所作贡献',u:'https://www.chinanews.com.cn/hr/2026/11-30/10740136.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:84},
+ {t:'新疆举办首届眼镜行业职业技能竞赛',u:'https://www.chinanews.com.cn/sh/2026/11-30/10740135.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:82},
+ {t:'2026第二十三届中国并购年会在西安举行 聚焦并购生态构建与产业新机遇',u:'https://www.chinanews.com.cn/cj/2026/11-30/10740134.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:80},
+ {t:'两岸农渔合作再结硕果："给台湾同胞带来更多实实在在的好处"',u:'https://www.chinanews.com.cn/gn/2026/11-30/10740140.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:78},
+ {t:'直播海报：U17世界杯中国VS塞尔维亚 陪国少冲击16强！',u:'https://www.chinanews.com.cn/ty/2026/11-30/10740138.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:76},
+ {t:'邂逅初冬浪漫 南京玄武湖畔银杏树"披"金装入画来',u:'https://www.chinanews.com.cn/tp/2026/11-30/10740132.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:74},
+ {t:'印度发生交通事故 致26人死亡12人受伤',u:'https://www.chinanews.com.cn/gj/2026/11-30/10740133.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:72},
+ {t:'中国海空军多型参展装备陆续飞抵珠海',u:'https://www.chinanews.com.cn/gn/2026/11-30/10740131.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:70},
+ {t:'外国人"想要一个深圳"，究竟想要什么？',u:'https://www.chinanews.com.cn/ll/2026/11-30/10740092.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:68},
+ {t:'《生物制造产业发展"十五五"规划》印发',u:'https://www.chinanews.com.cn/cj/2026/11-30/10740127.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:66},
+ {t:'郭士强：输球主要怪我 第六窗口期我们必须全胜',u:'https://www.chinanews.com.cn/ty/2026/11-30/10740124.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:64},
+ {t:'从指尖到田间：一张"小保单"的乡土抵达',u:'https://www.chinanews.com.cn/cj/2026/11-30/10740121.shtml',src:'中国新闻网',at:ts('2026-11-30'),hot:62}
  ],
  industry:[
-  {t:'新能源日报 · 2026年11月28日：华为数字能源三条线，重卡超充继续下沉',u:WX_DAILY,src:'公众号 · 新能源日报',at:ts('2026-11-28')},
-  {t:'以前的蔚来换电用户，能用上华为宁德的换电网络不？',u:'https://cj.sina.com.cn/articles/view/8462025563/1f860435b072057q7t?from=auto',src:'新浪财经头条',at:ts('2026-11-28')},
-  {t:'华为乾崑生态大会：年底接入230万根充电桩，与特来电、星星充电等合作',u:WX_DAILY,src:'公众号 · 新能源日报',at:ts('2026-11-26')},
-  {t:'荆门首座华为全液冷重卡充电站投用，双枪800A峰值电流',u:WX_DAILY,src:'荆门日报 / 公众号',at:ts('2026-11-26')},
-  {t:'望来充内蒙古准格尔旗重卡超充站投运，50个兆瓦级车位',u:WX_DAILY,src:'网易 / 公众号',at:ts('2026-11-26')},
-  {t:'顺顺充亮相CPSE2026深圳国际充换电与光储充展览会',u:WX_SHUN,src:'公众号 · 顺顺充',at:ts('2026-11-27')},
-  {t:'云快充十年：公用充电网络设备规模全国第一，向能源管理服务商升级',u:'https://finance.sina.com.cn/jjxw/2026-11-27/doc-inkacvhk7838084.shtml',src:'新浪财经',at:ts('2026-11-27')},
-  {t:'星星充电内蒙古1GW/4GWh构网储能并网，全球最大单体构网储能',u:'https://www.eqs-news.com/news/corporate/starcharge-connects-1-gw-4-gwh-lfp-battery-energy-storage-system-bess-to-grid-in-inner-mongolia/eefec726-f7a9-4a8b-ba1a-167a961ff59e_en',src:'美通社 / StarCharge',at:ts('2026-11-27')},
-  {t:'充电领域"头号玩家"：特来电单日充电量1.02亿度，终端103万台',u:'https://caifuhao.eastmoney.com/news/20261127093454744833930',src:'东方财富 · 财富号',at:ts('2026-11-27')},
-  {t:'充电桩早报(11月26日)：特来电×腾讯云AI合作，星星充电讲三网融合，云快充无新动作',u:'https://www.huizhidata.com/article/751',src:'慧知开源 · 充电桩早报',at:ts('2026-11-26')},
-  {t:'顺顺充提出"海陆空"无人全空间超级充电站，已接入滴滴、小鹏、宁德换电等',u:WX_SHUN,src:'公众号 · 顺顺充',at:ts('2026-11-27')},
-  {t:'单日充电量首破亿！特来电与腾讯云签署十年AI战略合作',u:'https://chd.in-en.com/html/chd-2463470.shtml',src:'国际充换电网',at:ts('2026-11-25')},
-  {t:'星星充电中国区总裁张荣纪：三网融合，增长点放在重卡与干线',u:'https://www.huizhidata.com/article/751',src:'金砖充换电论坛 / 慧知开源',at:ts('2026-11-25')},
-  {t:'从"建桩"到"全域电动化"：星星充电的三网融合答卷',u:'https://chd.in-en.com/html/chd-2463471.shtml',src:'国际充换电网',at:ts('2026-11-25')},
-  {t:'晨泰科技"兆瓦级液冷超充堆模块化扩容"专利公布',u:WX_CHARGE,src:'公众号 · 新能源充电动态',at:ts('2026-11-24')},
-  {t:'桩越建越多，单枪功率却几乎没涨｜新能源充电动态·第02期',u:WX_CHARGE,src:'公众号 · 新能源充电动态',at:ts('2026-11-24')},
-  {t:'福建首座风光储充换综合能源示范站在宁德投运',u:WX_CHARGE,src:'北极星储能网 / 公众号',at:ts('2026-11-23')},
-  {t:'从"卖电"到"调能"：充换电网络加速融入新型能源体系',u:'https://paper.people.com.cn/zgnyb/pc/content/202611/23/content_30193110.html',src:'中国能源报 / 人民网',at:ts('2026-11-23')},
-  {t:'易事特在CPSE2026发布兆瓦液冷重卡超充新品',u:WX_CHARGE,src:'国际能源网 / 公众号',at:ts('2026-11-20')},
-  {t:'车网互动收益有望再翻番，特来电2026年相关收益预计再翻倍',u:'https://finance.sina.com.cn/jjxw/2026-11-20/doc-inizkizh3945412.shtml',src:'新华财经 / 新浪财经',at:ts('2026-11-20')},
-  {t:'充电桩早报(11月20日)：特来电把重卡计价单位从"站"换成"通道"，星星充电推"持车持站"',u:'https://www.huizhidata.com/article/745',src:'慧知开源 · 充电桩早报',at:ts('2026-11-20')},
-  {t:'滴滴充电发布《充电站运维服务白皮书》，新电途把购电做成平台核心功能',u:'https://www.huizhidata.com/article/745',src:'东方财富网 / 慧知开源',at:ts('2026-11-19')},
-  {t:'补能大战进入"三国杀"时代：特来电上半年公共终端96万台、份额约22%',u:'https://m.gasgoo.com/news/70478539.html',src:'盖世汽车',at:ts('2026-11-18')},
-  {t:'截至9月底全国充电基础设施2477.7万个，同比增长37.2%',u:'https://m.gasgoo.com/news/70478539.html',src:'中国充电联盟 / 盖世汽车',at:ts('2026-11-18')},
-  {t:'宁德时代与蔚来竞速换电：巧克力换电年底冲3000座，蔚来已建4236座',u:'https://gu.qq.com/resources/shy/news/detail-v2/index.html?t=1#/index?_tentrees_trans=0&id=SN20261109123458a6f44ed4',src:'腾讯证券',at:ts('2026-11-09')},
-  {t:'全国首个"电力鸿蒙"兆瓦级液冷超充重卡示范站在昆明寻甸投产',u:WX_MW,src:'公众号 · 兆瓦闪充',at:ts('2026-11-03')}
+ {t:'截至10月底电动汽车充电基础设施总数同比增36.2%',u:'https://www.nea.gov.cn/20261127/5ee382fe8bdd4ae68a95bea6f8755c5b/c.html',src:'国家能源局',at:ts('2026-11-27')},
+ {t:'2026年10月全国电动汽车充电设施数据情况',u:'https://www.nea.gov.cn/20261120/b5c5d572988c4171982367855f9a1b26/c.html',src:'国家能源局',at:ts('2026-11-20')},
+ {t:'从"聚起来"到"用得好"：中国虚拟电厂发展报告(2026)解读',u:'https://www.nea.gov.cn/20261119/34a783e4c6aa437b86fdd61e5a84a2cc/c.html',src:'国家能源局',at:ts('2026-11-19')},
+ {t:'国庆假期高速公路新能源汽车日均充电量同比增长51.42%',u:'https://www.nea.gov.cn/20261008/1c0a3aeb34684c4f98e78109ddd6ddec/c.html',src:'国家能源局',at:ts('2026-10-08')},
+ {t:'未来5年，新能源汽车充电有这些变化',u:'https://www.gov.cn/zhengce/202608/content_7077537.htm',src:'中国政府网',at:ts('2026-08-01')},
+ {t:'截至10月底电动汽车充电基础设施总数达2539.1万个',u:'https://prpq.nea.gov.cn/hyzx/14972.html',src:'国家能源局',at:ts('2026-11-28')},
+ {t:'（经济观察）绿电赋能县域转型 东北产粮大县"换道超车"',u:'https://www.chinanews.com.cn/sh/2026/11-30/10740122.shtml',src:'中国新闻网',at:ts('2026-11-30')},
+ {t:'财界观察：青岛绿电产业链合拢，特来电虚拟电厂聚合容量超8000兆瓦',u:'https://finance.sina.cn/2026-11-28/detail-inkahkve7368169.d.html',src:'新浪财经',at:ts('2026-11-28')},
+ {t:'电力设备行业周报：12月中国电池排产环比-17.6%',u:'https://vip.stock.finance.sina.com.cn/q/go.php/vReport_Show/kind/lastest/rptid/849306378162/index.phtml',src:'新浪财经',at:ts('2026-11-30')},
+ {t:'国家发展改革委：推动能源消费绿色化低碳化',u:'https://finance.people.com.cn/n1/2026/1107/c1004-40829627.html',src:'人民网',at:ts('2026-11-07')},
+ {t:'中国充电联盟：到2030年充电基础设施总量超4000万个',u:'',src:'行业资讯',at:ts('2026-11-27')},
+ {t:'现代与宁德时代签约共建换电生态，将推换电版 Ioniq',u:'',src:'行业资讯',at:ts('2026-11-30')},
+ {t:'蔚来第三代 ES8 交付破17万辆，澳门举行交车仪式',u:'',src:'行业资讯',at:ts('2026-11-30')},
+ {t:'比亚迪德国"黑五"大降价：10款车型最高直降约50%',u:'',src:'行业资讯',at:ts('2026-11-30')},
+ {t:'小鹏 Robotaxi 开启无安全员载客试运营',u:'',src:'行业资讯',at:ts('2026-11-30')},
+ {t:'锂电产业链双周报：恩力发布530Wh/kg无负极锂金属准固态电芯',u:'',src:'行业资讯',at:ts('2026-11-30')},
+ {t:'赢合科技固态电池宽幅转印设备量产发货',u:'',src:'行业资讯',at:ts('2026-11-29')},
+ {t:'蜂巢能源龙鳞甲混合固液超充电池首发搭载魏牌V9X',u:'',src:'行业资讯',at:ts('2026-11-29')},
+ {t:'2026年第48周充电桩行业周报：总量仍涨、增量掉头',u:'',src:'行业资讯',at:ts('2026-11-28')},
+ {t:'中国充电联盟发布10月数据：公共桩528.3万个',u:'',src:'行业资讯',at:ts('2026-11-27')}
  ]
 };
 const FEED_NAMES={
@@ -629,7 +578,6 @@ const FEED_NAMES={
  'www.xinhuanet.com':'新华网','www.news.cn':'新华网','www.gov.cn':'中国政府网',
  'www.ithome.com':'IT之家','www.bjx.com.cn':'北极星','evcipa.org.cn':'中国充电联盟'
 };
-/* ============ 状态 ============ */
 const PRESET_FAVS=[];
 const DEFAULT={
   theme:'light', city:{name:'青岛',lat:36.0671,lon:120.3826}, reportTime:'08:30',
@@ -641,12 +589,10 @@ let state;
 try{state=Object.assign({},DEFAULT,JSON.parse(localStorage.getItem(LS)||'{}'))}catch(e){state=Object.assign({},DEFAULT)}
 state.plans=state.plans||{};state.customs=state.customs||[];
 if(!Array.isArray(state.favs))state.favs=[];
-// 初始分类只是种子：第一次打开时拷贝一份，之后所有增删改都写进 state.groups
 if(!Array.isArray(state.groups)||!state.groups.length){
   state.groups=seedGroups();
   store();
 }
-// 收藏 / 自定义是固定的系统分组，其余全部来自用户可编辑的 state.groups
 function groups(){return [
   {id:'fav',name:'收藏',icon:'⭐',items:[]},
   ...state.groups,
@@ -661,31 +607,25 @@ if(!state.favSeedVer){
   PRESET_FAVS.forEach(f=>{if(!ex.has(f.u))state.favs.push({...f})});
   state.favSeedVer=1;store();
 }
-// 兼容旧版：旧 RSS 地址迁入行业源
 if(!state.feeds||!Array.isArray(state.feeds.headline)){
   const old=(state.rss||'').trim();
   state.feeds={headline:FEED_PRESET.headline.map(x=>x[1]),industry:old?[old]:FEED_PRESET.industry.map(x=>x[1]),kw:FEED_PRESET.kw};
 }
 if(!Array.isArray(state.feeds.industry))state.feeds.industry=[];
-// 旧版缓存里那批僵尸 / 403 / 无日期源整体换成新预设，避免每次刷新白发 5 个无效请求
 const DEAD_FEEDS=['people.com.cn/rss/ywkx','xinhuanet.com/politics','ithome.com/rss','xinhuanet.com/auto','people.com.cn/rss/society'];
 if(state.feeds.headline.some(u=>DEAD_FEEDS.some(d=>u.includes(d)))||state.feeds.industry.some(u=>DEAD_FEEDS.some(d=>u.includes(d)))){
   const custom=state.feeds.industry.filter(u=>!DEAD_FEEDS.some(d=>u.includes(d))&&!/chinanews|gov\.cn/.test(u));
   state.feeds={headline:FEED_PRESET.headline.map(x=>x[1]),industry:custom,kw:FEED_PRESET.kw};
   store();
 }
-// 旧版关键词只覆盖充电桩，升级为电池 / 充电网 / 整车 / 能源全产业链口径；
-// kwVer 6 去掉了末尾单独的「|充电」——它会把「电动自行车充电器 / 无线充电」这类非本行业稿误收进右栏
 if(state.kwVer!==6){
   state.feeds.kw=FEED_PRESET.kw;
   state.kwVer=6;
   store();
 }
 if(typeof state.feeds.kw!=='string'||!state.feeds.kw)state.feeds.kw=FEED_PRESET.kw;
-// 手动补录入口已移除，历史补录数据不再展示
 state.manual={headline:[],industry:[]};
 delete state.news;delete state.rss;
-// 打开即完整（纯本地，不发任何网络请求）；左栏只保留 2026-11-28 当日头条
 if(!state.feedCache||typeof state.feedCache!=='object')state.feedCache={headline:[],industry:[]};
 if(!Array.isArray(state.feedCache.headline))state.feedCache.headline=[];
 if(!Array.isArray(state.feedCache.industry))state.feedCache.industry=[];
@@ -699,13 +639,11 @@ if(state.feedCache.seedVer!==5){
 let weather=null, activeTool='json', suggestItems=[], feedLoading=false, feedBusy=false;
 let activeLinkTab=state.homeTab||'fav';
 
-/* ============ Logo ============ */
 const TELD_LOGO='data:image/png;base64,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';
 function renderLogo(){
   $('#logoBox').innerHTML=`<img src="${esc(state.logo||TELD_LOGO)}" alt="特来电">`;
 }
 
-/* ============ 时钟 ============ */
 function weekOfYear(d){const s=new Date(d.getFullYear(),0,1);return Math.ceil(((d-s)/86400000+s.getDay()+1)/7)}
 function tick(){
   const d=new Date();
@@ -715,7 +653,6 @@ function tick(){
 }
 setInterval(tick,1000);
 
-/* ============ 天气 ============ */
 const WCODE={0:['☀️','晴'],1:['🌤️','晴间多云'],2:['⛅','多云'],3:['☁️','阴'],45:['🌫️','雾'],48:['🌫️','雾凇'],
  51:['🌦️','毛毛雨'],53:['🌦️','小雨'],55:['🌧️','细雨'],56:['🌧️','冻雨'],57:['🌧️','冻雨'],
  61:['🌧️','小雨'],63:['🌧️','中雨'],65:['🌧️','大雨'],66:['🌧️','冻雨'],67:['🌧️','冻雨'],
@@ -730,7 +667,6 @@ function setWeatherLink(){
   const el=$('#wDesc');el.style.cursor='pointer';el.title='点击查询该城市天气';
   el.onclick=()=>openWin('https://www.baidu.com/s?wd='+encodeURIComponent((state.city.name==='当前位置'?'':state.city.name)+'天气'));
 }
-// 本地 file:// 直开时部分浏览器会拦截跨域请求，故依次为：直连 → 公共转发 → 直达天气页
 async function getWeatherJSON(base){
   const urls=[base,'https://api.allorigins.win/raw?url='+encodeURIComponent(base)];
   for(const u of urls){
@@ -777,7 +713,6 @@ function locate(){
   },()=>toast('定位未授权，可在下拉框手动选城市'),{timeout:8000});
 }
 
-/* ============ 快捷入口 ============ */
 function allItems(){return groups().flatMap(g=>g.items.map(x=>({n:x.n,u:x.u,i:x.i,g:g.name,gid:g.id})))}
 function customItems(){return state.customs.map(c=>({...c,gid:'custom',g:'自定义',custom:true}))}
 function favItems(){return state.favs.map(c=>({...c,gid:'fav',g:'收藏'}))}
@@ -786,7 +721,6 @@ function handleOpen(it){
   if(it.u.startsWith('#tool:')){openTool(it.u.slice(6));return}
   openWin(it.u);
 }
-// act: add=☆加入收藏 / rmfav=×移出收藏 / del=×删除自定义
 function linkCard(it,act){
   const isTool=it.u.startsWith('#tool:');
   const ico=isTool?`<span class="li">${esc(it.i||'🧰')}</span>`:favHTML(it.u,it.i||'🔗');
@@ -820,7 +754,6 @@ function bindLinks(root){
         return;
       }
       if(el.dataset.u.startsWith('#tool:')){e.preventDefault();openTool(el.dataset.u.slice(6));return}
-      // 真实 href 交给浏览器原生新标签页打开，不做任何拦截
     };
   });
 }
@@ -830,7 +763,6 @@ function renderLinkTabs(){
   const tabs=all.map(g=>({id:g.id,name:g.name+(g.id==='fav'&&state.favs.length?` ${state.favs.length}`:'')}));
   $('#linkTabs').innerHTML=tabs.map(t=>`<button class="tab${t.id===activeLinkTab?' active':''}" data-id="${t.id}">${t.name}</button>`).join('');
   $('#linkTabs').querySelectorAll('.tab').forEach(b=>{
-    // 鼠标悬停到哪个标签就直接定在哪个标签，无需点击确认，移开也不回退
     b.onmouseenter=()=>selectTab(b.dataset.id);
     b.onclick=()=>selectTab(b.dataset.id);   // 触屏 / 点击同样生效
   });
@@ -859,7 +791,6 @@ function renderLinks(){
   box.innerHTML=html;bindLinks(box);
 }
 
-/* ============ 搜索 ============ */
 function initEngSel(){
   $('#engSel').innerHTML=ENGINES.map(e=>`<option value="${e[0]}">${e[1]}</option>`).join('');
   if(!ENGINES.some(e=>e[0]===state.engine))state.engine=ENGINES[0][0];
@@ -883,7 +814,6 @@ function doSearch(){
   $('#suggest').classList.remove('show');
 }
 
-/* ============ 待办计划（可切换日期，提前排明天 / 下周一） ============ */
 let planDate=today(), planQuick='today';
 function parseKey(k){const [y,m,d]=k.split('-').map(Number);return new Date(y,m-1,d)}
 function shiftKey(k,n){const d=parseKey(k);d.setDate(d.getDate()+n);return dkey(d)}
@@ -956,7 +886,6 @@ function carryOver(){
   store();renderPlan();toast(`已带回 ${left.length} 条到 ${dayLabel(planDate)}`);
 }
 
-/* ============ 每日早报 · 双栏实时新闻 ============ */
 function reportDue(){
   if(!state.report||state.report.date!==today())return true;
   const now=new Date(),[h,m]=(state.reportTime||'08:30').split(':').map(Number);
@@ -980,7 +909,6 @@ function buildReport(force){
   }
 }
 
-/* --- RSS 拉取：公共代理多通道，失败保留缓存 --- */
 function feedHost(u){try{const h=new URL(u).hostname.replace(/^www\./,'');return FEED_NAMES[h]||h}catch(e){return '资讯源'}}
 function parseDate(s){if(!s)return 0;const d=new Date(s);return isNaN(d)?0:d.getTime()}
 function escapeRe(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
@@ -1037,19 +965,13 @@ function mergeNews(a,b,cap){
   [...a,...b].forEach(x=>{const k=x.t.replace(/\s+/g,'').slice(0,42);if(!m.has(k))m.set(k,x)});
   return [...m.values()].slice(0,cap||30);
 }
-// 同源新闻文件：部署成 https 网址后，把 news.json 放在同一目录即可每天自动更新；
-// 本地 file:// 打开时该请求会失败，静默忽略，不影响「打开即完整呈现」
 async function loadNewsJSON(){
-  // 两条通道：① GitHub 仓库里的 news.json（每天由 Actions 更新，零 Netlify 部署、零 credits）
-  //          ② 同源 news.json（本地文件 / 站点自带快照）
-  // 任一失败都静默跳过，最后回退内置快照，绝不空栏、绝不把旧数据冲掉
   const gh=String(state.githubUser||'').trim()
     .replace(/^https?:\/\/github\.com\//i,'').replace(/\/.*$/,'').replace(/[^A-Za-z0-9_-]/g,'');
   const br=(String(state.githubBranch||'main').trim().replace(/[^A-Za-z0-9_.\/-]/g,''))||'main';
   const urls=[];
   if(gh){
     const base=`https://raw.githubusercontent.com/${gh}/teld-news/${br}/`;
-    // 先试根目录（GitHub Pages 版），再试 site/ 子目录（保留原网址版）；两种仓库结构都能读
     urls.push(base+'news.json?t='+Date.now());
     urls.push(base+'site/news.json?t='+Date.now());
   }
@@ -1069,8 +991,6 @@ async function loadNewsJSON(){
   }
   return [];
 }
-// 打开即完整：首屏先用内置快照同步渲染（不等待网络），随后在后台静默拉一次当天新闻；
-// 拉到就无声替换，拉不到保留快照。页面常开时每 5 分钟再拉一次，手动点 ↻ 可立即拉
 async function refreshFeeds(force,silent){
   if(feedBusy)return;
   feedBusy=true;
@@ -1086,10 +1006,6 @@ async function refreshFeeds(force,silent){
     if(pool.length){
       let kw=null;
       try{kw=new RegExp((state.feeds.kw||'').split('|').filter(Boolean).map(escapeRe).join('|'),'i')}catch(e){}
-      // 三条规定，修掉「IT之家数码稿占满今日头条、行业栏只剩 1 条」：
-      // ① news.json 是精选稿，只要它给了头条，就不再把 RSS 综合稿塞进左栏（否则今天的新稿会按时间挤掉精选要闻）
-      // ② 命中行业关键词的条目只进右栏，绝不重复进左栏
-      // ③ 右栏 = news.json 行业稿 + RSS 里命中关键词的当天补充，不按源站整批塞入
       const localHead=local.filter(x=>!x.ind), localInd=local.filter(x=>x.ind);
       const rss=res.flat();
       const isInd=x=>x.ind||(kw&&kw.test(x.t));
@@ -1109,7 +1025,6 @@ async function refreshFeeds(force,silent){
   }
 }
 
-/* --- 双栏渲染 --- */
 function fmtWhen(at,full){
   if(!at)return '近期要闻';
   const d=new Date(at);
@@ -1117,26 +1032,16 @@ function fmtWhen(at,full){
   const hm=`${pad(d.getHours())}:${pad(d.getMinutes())}`;
   return dkey(d)===today()?`今天 ${hm}`:`${pad(d.getMonth()+1)}/${pad(d.getDate())} ${hm}`;
 }
-// 新闻链接兜底：内置快照是「标题清单」，部分条目没有逐条核对过的原文链接，
-// 甚至多条标题复用同一个地址、或用带时效签名的分享链接。这类一律不假装是原文，
-// 改成「搜这条新闻」——点了一定能打开，且能找到真正的原文。
 const BAD_NEWS_HOST=/wv\.video\.qq\.com|mp\.weixin\.qq\.com\/s\?src=/i;
-function newsSearchUrl(t){
-  const GENERAL=new Set(['baidu','bing','google','sogou','duck']);
-  const e=ENGINES.find(x=>x[0]===state.engine&&GENERAL.has(x[0]))||ENGINES[0];
-  return e[2]+encodeURIComponent(String(t||'').replace(/[（(】」].*$/,'').slice(0,60));
-}
 function newsLink(x,counts){
   const raw=x.u?safeUrl(x.u):'';
   const bad=!raw||BAD_NEWS_HOST.test(raw)||(counts.get(raw)||0)>1;
-  return {u:bad?newsSearchUrl(x.t):raw,search:bad};
+  return {u:bad?'':raw,plain:bad};
 }
 function newsRows(key){
   const cache=state.feedCache||{headline:[],industry:[]};
   const mine=(state.manual[key]||[]).map(x=>({id:x.id,t:x.t,u:x.u,at:x.at||Date.now(),src:'手动补录',mine:true,hot:999}));
   let items=[...(cache[key]||[]),...mine],staleNote='';
-  // 今日头条：优先只显示今天；今天确实没有（周末/代理不通/源站未更新）时，
-  // 回退显示「最新一批」并明确标注日期，不冒充今天，也不留空栏
   if(key==='headline'){
     const td=items.filter(x=>x.at&&dkey(new Date(x.at))===today());
     if(td.length)items=td;
@@ -1147,12 +1052,8 @@ function newsRows(key){
     }
     items.sort((a,b)=>(b.hot??hotFor(b))-(a.hot??hotFor(a))||(b.at||0)-(a.at||0));
   }else{
-    // 充电行业资讯：当天排最前，但无论当天拉到几条，都保底 20 条、最多 30 条；
-    // 不足时按时间从近到远补足。右栏本来就是混合时间线，不再显示任何「今天只有 N 条 / 其余是历史」的说明条，
-    // 每条自带日期（已标），列表保持干净
     const MIN=20,MAX=30;
     items=items.filter(x=>x.at).sort((a,b)=>(b.at||0)-(a.at||0));
-    // 兜底：缓存被清空或历史条目不够时，用内置快照补齐，保证「起码 20 条」永远成立
     if(items.length<MIN){
       const keys=new Set(items.map(x=>x.t.replace(/\s+/g,'').slice(0,42)));
       SEED.industry.forEach(x=>{
@@ -1163,17 +1064,17 @@ function newsRows(key){
     }
     const td=items.filter(x=>dkey(new Date(x.at))===today());
     items=items.slice(0,Math.min(items.length,Math.min(MAX,Math.max(MIN,td.length))));
-    // 不写提示条：右栏按时间从近到远混排，条目自带日期，够清楚
   }
   if(!items.length)return `<div class="nrow err"><span class="ni">!</span><div class="nb"><span class="nt">${key==='headline'?'暂无头条':'暂无内容'}</span><div class="nm">点上方「↻ 刷新资讯」重新拉取</div></div></div>`;
   const counts=new Map();
   items.forEach(x=>{const r=x.u?safeUrl(x.u):'';if(r)counts.set(r,(counts.get(r)||0)+1)});
   return staleNote+items.map((x,i)=>{
-    const lk=newsLink(x,counts),u=lk.u;
-    const title=`<a class="nt" href="${esc(u)}" ${openAttrs()} data-u="${esc(u)}" data-n="${esc(x.t)}">${esc(x.t)}</a>`;
+    const lk=newsLink(x,counts);
+    const title=lk.plain?`<span class="nt">${esc(x.t)}</span>`
+      :`<a class="nt" href="${esc(lk.u)}" ${openAttrs()} data-u="${esc(lk.u)}" data-n="${esc(x.t)}">${esc(x.t)}</a>`;
     const stamp=`<span class="${x.at&&dkey(new Date(x.at))===today()&&!x.mine?'today':''}">${esc(fmtWhen(x.at,key==='industry'))}</span>`;
     const hotCls=key==='headline'&&i<3?' hot':'';
-    return `<div class="nrow"><span class="ni${hotCls}">${i+1}</span><div class="nb">${title}<div class="nm"><span class="src">${esc(x.src||'资讯源')}</span>${stamp}${lk.search?'<span class="via">搜原文</span>':''}${x.mine?'<span class="mine">手动补录</span>':''}${x.live&&!lk.search?'<span>· 新拉取</span>':''}</div></div>${x.mine?`<button class="nx" data-del="${esc(x.id)}" title="删除">×</button>`:''}</div>`;
+    return `<div class="nrow"><span class="ni${hotCls}">${i+1}</span><div class="nb">${title}<div class="nm"><span class="src">${esc(x.src||'资讯源')}</span>${stamp}${x.mine?'<span class="mine">手动补录</span>':''}${x.live?'<span>· 新拉取</span>':''}</div></div>${x.mine?`<button class="nx" data-del="${esc(x.id)}" title="删除">×</button>`:''}</div>`;
   }).join('');
 }
 function newsCol(key,title,ico,hint){
@@ -1209,9 +1110,7 @@ function bindReportEvents(){
     store();renderReport();
   });
 }
-/* 资讯源为内置默认，无需用户配置；打开即完整呈现 */
 
-/* ============ 弹窗 ============ */
 function showModal(title,html){$('#modalTitle').textContent=title;$('#modalBody').innerHTML=html;$('#mask').classList.add('show')}
 function closeModal(){$('#mask').classList.remove('show')}
 $('#modalClose').onclick=closeModal;
@@ -1220,7 +1119,6 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){closeModal();$('#suggest').classList.remove('show')}
 });
 
-/* ============ 小工具箱 ============ */
 const TOOLS=[
  ['json','{} JSON 格式化','解析 / 压缩 / 校验 JSON，定位报错位置'],
  ['time','⏱ 时间戳转换','秒 / 毫秒与本地时间互转'],
@@ -1346,8 +1244,6 @@ function renderToolPane(){
   }
 }
 
-/* ============ 设置 / 快捷入口自定义 ============ */
-// 添加网址：可选择放到哪个分类，不再固定丢进「自定义」
 function openAddLink(){
   const opts=[...state.groups.map(g=>`<option value="${esc(g.id)}"${g.id===activeLinkTab?' selected':''}>${esc(g.name)}</option>`),
     `<option value="custom"${activeLinkTab==='custom'?' selected':''}>自定义</option>`].join('');
@@ -1370,7 +1266,6 @@ function openAddLink(){
   };
 }
 
-/* ---- 管理弹窗：分类自己写、网址自己增删 ---- */
 let mgrSel=null;
 function openLinkManager(){
   mgrSel=state.groups.some(g=>g.id===activeLinkTab)?activeLinkTab:(state.groups[0]&&state.groups[0].id)||null;
@@ -1431,7 +1326,6 @@ function drawLinkManager(){
      </div>
    </div>`);
 
-  // 左列：切换 / 排序 / 新建 / 恢复
   $('#modalBody').querySelectorAll('.mgr-g').forEach(el=>{
     el.onclick=e=>{
       const a=e.target.dataset.a||'',k=+el.dataset.k;
@@ -1464,7 +1358,6 @@ function drawLinkManager(){
   };
   if(!g)return;
 
-  // 右列：分类属性 / 行编辑 / 新增网址
   $('#mgSaveG').onclick=()=>{
     mgrSyncRows();
     g.name=$('#mgName').value.trim()||g.name;
@@ -1502,7 +1395,7 @@ function openSettings(){
      <div class="set-item"><span>默认搜索引擎</span><select id="sEng">${ENGINES.map(e=>`<option value="${e[0]}">${e[1]}</option>`).join('')}</select></div>
      <div class="set-item"><span>城市 / 经纬度</span><div style="display:flex;gap:6px"><select id="sCity" style="flex:1">${CITIES.map(c=>`<option value="${c[0]}">${c[0]}</option>`).join('')}</select><input type="text" id="sLat" placeholder="纬度" style="width:78px"><input type="text" id="sLon" placeholder="经度" style="width:78px"></div></div>
    </div>
-   <div class="set-note" style="margin-top:10px">今日头条与充电行业资讯<b>打开即在后台取一次当天新闻</b>，之后每 5 分钟自动刷新；右栏覆盖电池 / 充电桩 / 充电网 / 新能源车等全产业链，当天排最前、保底 20 条、最多 30 条；当天不足时按时间从近到远补足到 20 条，每条自带日期，不会只剩一两条。有逐条原文链接的直达原文，标注「搜原文」的会自动用搜索引擎找这条新闻，保证点得开。也可点早报右上「↻ 刷新资讯」手动拉取。</div>
+   <div class="set-note" style="margin-top:10px">今日头条与充电行业资讯<b>打开即在后台取一次当天新闻</b>，之后每 5 分钟自动刷新；右栏覆盖电池 / 充电桩 / 充电网 / 新能源车等全产业链，当天排最前、保底 20 条、最多 30 条；当天不足时按时间从近到远补足到 20 条，每条自带日期，不会只剩一两条。有可核实原文链接的直达权威原文，没有的只显示标题，不做成链接、也不跳搜索。也可点早报右上「↻ 刷新资讯」手动拉取。</div>
    <div style="margin-top:10px"><label class="chk"><input type="checkbox" id="sNotify"> 手动刷新时发送桌面通知（需浏览器授权）</label></div>
    <div class="set-section">新闻自动更新</div>
    <div class="set-grid">
@@ -1546,7 +1439,6 @@ function openSettings(){
   $('#sClear').onclick=()=>{if(confirm('确定清空本机保存的全部数据？此操作不可撤销。')){localStorage.removeItem(LS);location.reload()}};
 }
 
-/* ============ 主题 / 事件绑定 ============ */
 function applyTheme(){document.documentElement.setAttribute('data-theme',state.theme);$('#themeBtn').textContent=state.theme==='dark'?'☀️':'🌙'}
 function init(){
   showFrameTip();
@@ -1554,7 +1446,6 @@ function init(){
   renderPlan();tick();
   loadWeather();
   if(!state.report||state.report.date!==today())buildReport(false);else renderReport();
-  // 首屏已完整呈现，这里后台静默补一次当天新闻；不转圈、不阻塞、不影响「打开即完整」
   refreshFeeds(false,true);
   $('#engSel').onchange=e=>{state.engine=e.target.value;store()};
   $('#citySel').onchange=e=>{const c=CITIES.find(x=>x[0]===e.target.value);if(c){state.city={name:c[0],lat:c[1],lon:c[2]};store();loadWeather()}};
@@ -1581,13 +1472,11 @@ $('#manageLinkBtn').onclick=openLinkManager;
   $('#carryBtn').onclick=carryOver;
   const FEED_INTERVAL=5*60*1000;
   setInterval(()=>{if(!document.hidden)loadWeather()},30*60*1000);
-  // 今日头条与行业资讯：打开时已静默拉过一次；页面常开时每 5 分钟再拉一次
   setInterval(()=>{if(!document.hidden)refreshFeeds(false)},FEED_INTERVAL);
   document.addEventListener('visibilitychange',()=>{
     if(document.hidden)return;
     tick();
     if(reportDue())buildReport(false);   // 早报只本地重排
-    // 从后台回来且距上次拉取已超过 5 分钟，补一次
     const at=(state.feedCache&&state.feedCache.at)||0;
     if(Date.now()-at>=FEED_INTERVAL)refreshFeeds(false);
   });
