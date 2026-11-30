@@ -561,16 +561,16 @@ const SEED={
  {t:'财界观察：青岛绿电产业链合拢，特来电虚拟电厂聚合容量超8000兆瓦',u:'https://finance.sina.cn/2026-11-28/detail-inkahkve7368169.d.html',src:'新浪财经',at:ts('2026-11-28')},
  {t:'电力设备行业周报：12月中国电池排产环比-17.6%',u:'https://vip.stock.finance.sina.com.cn/q/go.php/vReport_Show/kind/lastest/rptid/849306378162/index.phtml',src:'新浪财经',at:ts('2026-11-30')},
  {t:'国家发展改革委：推动能源消费绿色化低碳化',u:'https://finance.people.com.cn/n1/2026/1107/c1004-40829627.html',src:'人民网',at:ts('2026-11-07')},
- {t:'中国充电联盟：到2030年充电基础设施总量超4000万个',u:'',src:'行业资讯',at:ts('2026-11-27')},
- {t:'现代与宁德时代签约共建换电生态，将推换电版 Ioniq',u:'',src:'行业资讯',at:ts('2026-11-30')},
- {t:'蔚来第三代 ES8 交付破17万辆，澳门举行交车仪式',u:'',src:'行业资讯',at:ts('2026-11-30')},
- {t:'比亚迪德国"黑五"大降价：10款车型最高直降约50%',u:'',src:'行业资讯',at:ts('2026-11-30')},
- {t:'小鹏 Robotaxi 开启无安全员载客试运营',u:'',src:'行业资讯',at:ts('2026-11-30')},
- {t:'锂电产业链双周报：恩力发布530Wh/kg无负极锂金属准固态电芯',u:'',src:'行业资讯',at:ts('2026-11-30')},
- {t:'赢合科技固态电池宽幅转印设备量产发货',u:'',src:'行业资讯',at:ts('2026-11-29')},
- {t:'蜂巢能源龙鳞甲混合固液超充电池首发搭载魏牌V9X',u:'',src:'行业资讯',at:ts('2026-11-29')},
- {t:'2026年第48周充电桩行业周报：总量仍涨、增量掉头',u:'',src:'行业资讯',at:ts('2026-11-28')},
- {t:'中国充电联盟发布10月数据：公共桩528.3万个',u:'',src:'行业资讯',at:ts('2026-11-27')}
+ {t:'从五方面积极有序推进新型电网建设工作',u:'https://www.nea.gov.cn/20261030/744aac9077204b1bbf5659f24f190462/c.html',src:'国家能源局',at:ts('2026-10-30')},
+ {t:'全面提升海南自贸港能源电力支撑能力座谈会在琼召开',u:'https://www.nea.gov.cn/20261026/7f3683cc75cc4b22858df0eebf217512/c.html',src:'国家能源局',at:ts('2026-10-26')},
+ {t:'截至9月底，我国电动汽车充电基础设施总数达到2477.7万个',u:'https://www.nea.gov.cn/20261022/68db6ff245ac43d3b704434c73e81597/c.html',src:'国家能源局',at:ts('2026-10-22')},
+ {t:'推动煤电与新能源融合发展 拓展新能源开发消纳空间',u:'https://www.nea.gov.cn/20261021/6b7a90e7354d449599dadb53f0e6e567/c.html',src:'国家能源局',at:ts('2026-10-21')},
+ {t:'国庆假期前3天高速公路新能源汽车充电近300万次',u:'https://www.nea.gov.cn/20261008/397036e746f9461f9d4c4b67b740cbe7/c.html',src:'国家能源局',at:ts('2026-10-08')},
+ {t:'国庆假期首日高速公路充电量同比增长60.4%',u:'https://www.nea.gov.cn/20261002/6cc9b8aed9db4bef91a5e89401def900/c.html',src:'国家能源局',at:ts('2026-10-02')},
+ {t:'2026年8月全国电动汽车充电设施数据情况',u:'https://www.nea.gov.cn/20260923/e63286a4c4174cf69bc13a772ae72d5f/c.html',src:'国家能源局',at:ts('2026-09-23')},
+ {t:'图表：我国电动汽车充电基础设施总数达2422.3万个',u:'https://www.gov.cn/zhengce/jiedu/tujie/202609/content_7081897.htm',src:'中国政府网',at:ts('2026-09-23')},
+ {t:'国家能源局召开新型电网建设工作部署会',u:'https://www.nea.gov.cn/20260902/6a6147bd0a244735af4c28e3e285af6f/c.html',src:'国家能源局',at:ts('2026-09-02')},
+ {t:'电动汽车充电设施服务能力"三年倍增"行动方案',u:'https://www.gov.cn/lianbo/bumen/202510/P020251015833134832825.pdf',src:'中国政府网',at:ts('2026-09-01')}
  ]
 };
 const FEED_NAMES={
@@ -1395,7 +1395,7 @@ function openSettings(){
      <div class="set-item"><span>默认搜索引擎</span><select id="sEng">${ENGINES.map(e=>`<option value="${e[0]}">${e[1]}</option>`).join('')}</select></div>
      <div class="set-item"><span>城市 / 经纬度</span><div style="display:flex;gap:6px"><select id="sCity" style="flex:1">${CITIES.map(c=>`<option value="${c[0]}">${c[0]}</option>`).join('')}</select><input type="text" id="sLat" placeholder="纬度" style="width:78px"><input type="text" id="sLon" placeholder="经度" style="width:78px"></div></div>
    </div>
-   <div class="set-note" style="margin-top:10px">今日头条与充电行业资讯<b>打开即在后台取一次当天新闻</b>，之后每 5 分钟自动刷新；右栏覆盖电池 / 充电桩 / 充电网 / 新能源车等全产业链，当天排最前、保底 20 条、最多 30 条；当天不足时按时间从近到远补足到 20 条，每条自带日期，不会只剩一两条。有可核实原文链接的直达权威原文，没有的只显示标题，不做成链接、也不跳搜索。也可点早报右上「↻ 刷新资讯」手动拉取。</div>
+   <div class="set-note" style="margin-top:10px">今日头条与充电行业资讯<b>打开即在后台取一次当天新闻</b>，之后每 5 分钟自动刷新；右栏覆盖电池 / 充电桩 / 充电网 / 新能源车等全产业链，当天排最前、保底 20 条、最多 30 条；当天不足时按时间从近到远补足到 20 条，每条自带日期，不会只剩一两条。每日头条与充电行业资讯均只收录权威官网逐条核实过的原文链接，点标题直达原文；不足 20 条时用国家能源局、中国政府网等官网最近原文补足并标注日期。也可点早报右上「↻ 刷新资讯」手动拉取。</div>
    <div style="margin-top:10px"><label class="chk"><input type="checkbox" id="sNotify"> 手动刷新时发送桌面通知（需浏览器授权）</label></div>
    <div class="set-section">新闻自动更新</div>
    <div class="set-grid">
