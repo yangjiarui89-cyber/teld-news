@@ -73,6 +73,8 @@ function parseRSS(xml, src) {
     const ts = pub ? Date.parse(pub) : 0;
     const sm = b.match(/<source[^>]*>([\s\S]*?)<\/source>/i);
     const source = sm ? decode(sm[1]) : src;
+    const last = Math.max(link.lastIndexOf('http://'), link.lastIndexOf('https://'));
+    if (last > 0) return null;
     if (!title || !/^https?:\/\//i.test(link) || !ts || Number.isNaN(ts)) return null;
     return { t: title, u: link, src: source || src, at: ts };
   }).filter(Boolean);
@@ -127,7 +129,7 @@ if (fresh.length < 5) {
 function merge(group) {
   const pool = [
     ...fresh.filter(x => group === 'ind' ? (x.g === 'ind' || IND_KW.test(x.t)) : (x.g === 'head' && !IND_KW.test(x.t))),
-    ...(group === 'ind' ? oldInd : oldHead).map(x => ({ ...x, at: Number(x.at) || Date.parse(x.date) || 0 }))
+    ...(group === 'ind' ? oldInd : oldHead).filter(x => /^https?:\/\//i.test(String(x.u || x.link || ''))).map(x => ({ ...x, at: Number(x.at) || Date.parse(x.date) || 0 }))
   ];
   const seen = new Set(), out = [];
   for (const x of pool) {
