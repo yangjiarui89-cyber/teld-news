@@ -1,172 +1,245 @@
 {
+  "generatedAt": "2026-11-30T09:35:36.314Z",
+  "sources": [
+    "Google·充电桩 充电基础设施",
+    "Google·充电网 充电运营 特来电",
+    "Google·动力电池 固态电池 锂电",
+    "Google·储能电站 构网储能",
+    "Google·新能源汽车 销量 政策",
+    "Google·超充 液冷 兆瓦充电",
+    "Google·换电 蔚来 宁德时代",
+    "Google·V2G 车网互动 虚拟电厂",
+    "Google·光储充 充电站",
+    "Google·中国充电联盟 充电设施数据",
+    "Google·电动重卡 补能",
+    "Google·光伏 绿电 电价",
+    "Google·EV charging station",
+    "Google·EV battery energy storage",
+    "Google·今日要闻 国内",
+    "Google·财经要闻 今日",
+    "Google·科技新闻 今日",
+    "Google·政策 发布 今日",
+    "Bing·充电桩 充电基础设施",
+    "Bing·充电网 充电运营 特来电",
+    "Bing·动力电池 固态电池 锂电",
+    "Bing·储能电站 构网储能",
+    "Bing·新能源汽车 销量 政策",
+    "Bing·超充 液冷 兆瓦充电",
+    "中新网·滚动",
+    "中国政府网·政策"
+  ],
   "counts": {
-    "headline": 18,
-    "industry": 20
+    "headline": 20,
+    "industry": 40
   },
   "headline": [
     {
+      "t": "前10月中国营业性货运量同比增2.2%",
+      "u": "https://www.chinanews.com.cn/cj/2026/11-30/10740174.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "用一杯葡萄美酒，醉美在云南香格里拉",
+      "u": "https://www.chinanews.com.cn/sh/2026/11-30/10740173.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "经纬之间，浙江服装产业如何“裁出”新意？",
+      "u": "https://www.chinanews.com.cn/cj/2026/11-30/10740172.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "《习近平法治思想学习纲要（2025年版）》英文版出版发行",
+      "u": "https://www.chinanews.com.cn/gn/2026/11-30/10740154.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "中缅边民共饮一江水共叙胞波情",
+      "u": "https://www.chinanews.com.cn/aseaninfo/2026/11-30/10740171.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "探索破解中国式居家养老困局 海港人寿发布“乐养宜家”居家养老服务体系",
+      "u": "https://www.chinanews.com.cn/cj/2026/11-30/10740167.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "中国贸促会：9月全球经贸摩擦指数环比小幅回升 印度居首",
+      "u": "https://www.chinanews.com.cn/cj/2026/11-30/10740168.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "减少跨工具搬运素材，豆包工作独家接入即梦插件与即梦短剧插件",
+      "u": "https://www.chinanews.com.cn/cj/2026/11-30/10740164.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "县域流通短板加速补齐 消费供给扩容提质",
+      "u": "https://www.chinanews.com.cn/cj/2026/11-30/10740143.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "辽宁省铁岭市银州区工商联创新执委会形式 聚力招商赋能民企发展",
+      "u": "https://www.chinanews.com.cn/txy/2026/11-30/10740153.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "【学习贯彻五中全会精神在基层】辽宁本溪：让路灯亮到百姓的心坎上 新疆乌鲁木齐：回应群众关切 办好民生实事",
+      "u": "https://www.chinanews.com.cn/sh/2026/11-30/10740087.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "我国新能源装备循环利用体系加快成型",
+      "u": "https://www.chinanews.com.cn/sh/2026/11-30/10740165.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "各地小麦田间管理有序开展",
+      "u": "https://www.chinanews.com.cn/sh/2026/11-30/10740163.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "首批基金T类份额亮相 投顾双重收费要翻篇",
+      "u": "https://www.chinanews.com.cn/cj/2026/11-30/10740155.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "更多资金资源投资于人",
+      "u": "https://www.chinanews.com.cn/ll/2026/11-30/10740158.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "非遗大会首次在我国举办 将审议64项非遗申报",
+      "u": "https://www.chinanews.com.cn/gn/2026/11-30/10740152.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "新规明日施行！网售重点工业产品有了质量硬规矩",
+      "u": "https://www.chinanews.com.cn/cj/2026/11-30/10740151.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "学习贯彻五中全会精神·板报微课堂⑩：阳光物业守护群众安居梦",
+      "u": "https://www.chinanews.com.cn/gn/2026/11-30/10740150.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
+      "t": "机构鱼龙混杂 陪诊师考证竟被诱导当“号贩子”",
+      "u": "https://www.chinanews.com.cn/sh/2026/11-30/10740148.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-11-30",
+      "hot": 100
+    },
+    {
       "t": "中国共产党如何引领中国创造发展奇迹",
       "u": "https://www.chinanews.com.cn/ll/2026/11-30/10740147.shtml",
-      "src": "中国新闻网",
+      "src": "中新网·滚动",
       "date": "2026-11-30",
-      "hot": 96
-    },
-    {
-      "t": "A股持续放量上涨 创业板指周一涨逾4％",
-      "u": "https://www.chinanews.com.cn/cj/2026/11-30/10740142.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 94
-    },
-    {
-      "t": "新赛道红利，究竟有没有传导到普通人？",
-      "u": "https://www.chinanews.com.cn/cj/2026/11-30/10740144.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 92
-    },
-    {
-      "t": "西藏举行\"全国交通安全日\"主题宣传活动",
-      "u": "https://www.chinanews.com.cn/sh/2026/11-30/10740139.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 90
-    },
-    {
-      "t": "济南一高中为女足设立荣誉展馆 传承\"铿锵玫瑰\"精神",
-      "u": "https://www.chinanews.com.cn/ty/2026/11-30/10740141.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 88
-    },
-    {
-      "t": "穿越符号——马里尼字形视觉艺术展在济南开展",
-      "u": "https://www.chinanews.com.cn/cul/2026/11-30/10740137.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 86
-    },
-    {
-      "t": "泰国前总理、前国会主席高度评价华侨华人所作贡献",
-      "u": "https://www.chinanews.com.cn/hr/2026/11-30/10740136.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 84
-    },
-    {
-      "t": "新疆举办首届眼镜行业职业技能竞赛",
-      "u": "https://www.chinanews.com.cn/sh/2026/11-30/10740135.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 82
-    },
-    {
-      "t": "2026第二十三届中国并购年会在西安举行 聚焦并购生态构建与产业新机遇",
-      "u": "https://www.chinanews.com.cn/cj/2026/11-30/10740134.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 80
-    },
-    {
-      "t": "两岸农渔合作再结硕果：\"给台湾同胞带来更多实实在在的好处\"",
-      "u": "https://www.chinanews.com.cn/gn/2026/11-30/10740140.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 78
-    },
-    {
-      "t": "直播海报：U17世界杯中国VS塞尔维亚 陪国少冲击16强！",
-      "u": "https://www.chinanews.com.cn/ty/2026/11-30/10740138.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 76
-    },
-    {
-      "t": "邂逅初冬浪漫 南京玄武湖畔银杏树\"披\"金装入画来",
-      "u": "https://www.chinanews.com.cn/tp/2026/11-30/10740132.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 74
-    },
-    {
-      "t": "印度发生交通事故 致26人死亡12人受伤",
-      "u": "https://www.chinanews.com.cn/gj/2026/11-30/10740133.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 72
-    },
-    {
-      "t": "中国海空军多型参展装备陆续飞抵珠海",
-      "u": "https://www.chinanews.com.cn/gn/2026/11-30/10740131.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 70
-    },
-    {
-      "t": "外国人\"想要一个深圳\"，究竟想要什么？",
-      "u": "https://www.chinanews.com.cn/ll/2026/11-30/10740092.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 68
-    },
-    {
-      "t": "《生物制造产业发展\"十五五\"规划》印发",
-      "u": "https://www.chinanews.com.cn/cj/2026/11-30/10740127.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 66
-    },
-    {
-      "t": "郭士强：输球主要怪我 第六窗口期我们必须全胜",
-      "u": "https://www.chinanews.com.cn/ty/2026/11-30/10740124.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 64
-    },
-    {
-      "t": "从指尖到田间：一张\"小保单\"的乡土抵达",
-      "u": "https://www.chinanews.com.cn/cj/2026/11-30/10740121.shtml",
-      "src": "中国新闻网",
-      "date": "2026-11-30",
-      "hot": 62
+      "hot": 100
     }
   ],
   "industry": [
     {
-      "t": "截至10月底电动汽车充电基础设施总数同比增36.2%",
-      "u": "https://www.nea.gov.cn/20261127/5ee382fe8bdd4ae68a95bea6f8755c5b/c.html",
-      "src": "国家能源局",
-      "date": "2026-11-27"
+      "t": "18.44MW！京能集团电动重卡智慧充电站项目PC招标",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oZnctTFliZjdDam1VWVVfUWgzSGk1Si1yYy1sbGxFVy1qME1FM0dLdlphVFVNd2pCTWd3Z3FZQmhvd1JQV0N4ZUhiQkJnRUoxSDA1Mg?oc=5",
+      "src": "世纪新能源网",
+      "date": "2026-11-30"
     },
     {
-      "t": "2026年10月全国电动汽车充电设施数据情况",
-      "u": "https://www.nea.gov.cn/20261120/b5c5d572988c4171982367855f9a1b26/c.html",
-      "src": "国家能源局",
-      "date": "2026-11-20"
+      "t": "换电像加油一样轻松？曾清林广州车展现场聊补能|宁德时代|曾清林|奕境|蔚来|华为|换电_新浪新闻",
+      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YSWRLT21hOE92dEdBVjdodVdzMGQtVGxuRHRmRDJBWWk0RmsxRW9XZE1VMEc3UFJvRXN0blpGOHlEbC04a2FSYW1HZjBMYkVYUWw4TlBicWtTRnZnVWF3MWNYaw?oc=5",
+      "src": "新浪网",
+      "date": "2026-11-30"
     },
     {
-      "t": "从\"聚起来\"到\"用得好\"：中国虚拟电厂发展报告(2026)解读",
-      "u": "https://www.nea.gov.cn/20261119/34a783e4c6aa437b86fdd61e5a84a2cc/c.html",
-      "src": "国家能源局",
-      "date": "2026-11-19"
+      "t": "广汽推进“300城计划” 2030年将建成十万充电终端生态网",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RTlNOTmRaaUpqT3h1TmhnUzFBOTE3T055X1d5TFB3d1FiRml0V2g0aF9ySVN6aFhNOWUzbElIMEsyTmJ5WDhkV0Q3VGw4MUdTeTg1MQ?oc=5",
+      "src": "世纪新能源网",
+      "date": "2026-11-30"
     },
     {
-      "t": "国庆假期高速公路新能源汽车日均充电量同比增长51.42%",
-      "u": "https://www.nea.gov.cn/20261008/1c0a3aeb34684c4f98e78109ddd6ddec/c.html",
-      "src": "国家能源局",
-      "date": "2026-10-08"
+      "t": "行业首批认证！盛弘股份全功率段充电堆获一级能效认证",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GNU5aQ21DX1dZRDFQd3cyVjRMVVhPNFNrUV9aUWJpUm92RFduazNSa3dhUFQ4T2FJNEt4ZHR1YlNSWC16T2pTcGtwZXF0cWhrcGJrcA?oc=5",
+      "src": "世纪新能源网",
+      "date": "2026-11-30"
     },
     {
-      "t": "未来5年，新能源汽车充电有这些变化",
-      "u": "https://www.gov.cn/zhengce/202608/content_7077537.htm",
-      "src": "中国政府网",
-      "date": "2026-08-01"
+      "t": "蔚来EC6租电23万起值不值？3个维度说透轿跑SUV怎么选+FAQ",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoRVlCWGtLbnlUZWhfeFMxVjBIUDd4c2VTcXdsTFNYSXRMNkNLNEtYX1c3UkY3dEVDWHpfT2dveDA2MGZ4SFdNT2dDcHZkRGkyeTFoUEhMbk5TRW9JMHpR?oc=5",
+      "src": "新浪网",
+      "date": "2026-11-30"
     },
     {
-      "t": "截至10月底电动汽车充电基础设施总数达2539.1万个",
-      "u": "https://prpq.nea.gov.cn/hyzx/14972.html",
-      "src": "国家能源局",
-      "date": "2026-11-28"
+      "t": "都在猜换电是不是怕了，可华为宁德吉利也选了这条路|宁德时代|华为|吉利|蔚来|换电技术|高倍率充电_新浪新闻",
+      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05R21IbW5QamNiak5OSE51b2hSWnZrMHVGbEVqc1lVN1JzMW5POGdwYXczbG5pU1dheUxweGhVTFFoNlE3akpSSWp5V0Fmb0F5NTZROVNHblgydUx4X1Z6MldFdw?oc=5",
+      "src": "新浪网",
+      "date": "2026-11-30"
+    },
+    {
+      "t": "工信部拟设固态锂电池标准项目组，产业化标准体系建设提速",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aZW1QaU1zSUhwc2xZdXVjTzdaRDdCWXFFRVNSNEI0SDhQZ245V1daZDkxRTlnSHlZSno5dXhSaVNjeUNKTmswY3RRams4OERkTnptc3ZMcksyOFZF?oc=5",
+      "src": "caiwennews.com",
+      "date": "2026-11-30"
+    },
+    {
+      "t": "30 万级纯电旗舰，奕境X9 为何把换电生态看得比智驾更重？|奕境X9|宁德时代|曾清林|华为|蔚来|换电_新浪新闻",
+      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15d0lFaTRKMl9ZaVVaZ2ZsU0Q5U3N4YU03WW1oQVJ0WGthM3BwVWtqZExTVU1HS1JvbEJRQ3phQ3ItdWtfQlQyTmxzdjFjaWRmNnl5OHNDWGREVEQ0WGpZMWZhdw?oc=5",
+      "src": "新浪网",
+      "date": "2026-11-30"
+    },
+    {
+      "t": "新建公共领域充电设施3198个，杭州这“桩”民生实事提前完成_杭州网",
+      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wWERjWDg1N1IzRkUzSTdzUXdabWhXcW1kMnFXYTVUbTMtc25qdHgxdjlrdTlyOGloU2x4ZUdHLUxlWWh4WnRKTGVUN21rRThYT1p0a3BnMFhOZmFHaGFuYl9hT2xmQ2RXc0RwaUxGSTdKZVVXQkhXRndNbkstUQ?oc=5",
+      "src": "车行杭州",
+      "date": "2026-11-30"
+    },
+    {
+      "t": "2026年新能源汽车充电服务费封顶0.5元/度，家用桩补贴最高1500元，值得装吗？3个维度说清+FAQ",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FQjJ1ZjFPVG9pR3BCTXJPMUtGbUYzRXBwdVJkbElkR1YwT1N3Q0otV0lhLXUwdlo2YzczVk9ISzdYb3lWUC1KSmcwNEsyUlAtNnVIcFdJY0pjREV6WlJr?oc=5",
+      "src": "手机新浪网",
+      "date": "2026-11-30"
+    },
+    {
+      "t": "新能源汽车充电服务费封顶0.5元/度，2026年充电真能闭眼冲吗？3个维度说清+FAQ",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TYUdYRFB2aUswMHV6YmpBWG9samdObnREcTNkN2Zpd3V1bDJ6REJ5RVFmNUh4WVVNd2xkM2dGdHdrRUpHdlRaeUJySDViS3EzN3ZqUVBiTTBuWDVyMjBv?oc=5",
+      "src": "手机新浪网",
+      "date": "2026-11-30"
     },
     {
       "t": "（经济观察）绿电赋能县域转型 东北产粮大县\"换道超车\"",
@@ -175,82 +248,172 @@
       "date": "2026-11-30"
     },
     {
-      "t": "财界观察：青岛绿电产业链合拢，特来电虚拟电厂聚合容量超8000兆瓦",
-      "u": "https://finance.sina.cn/2026-11-28/detail-inkahkve7368169.d.html",
-      "src": "新浪财经",
-      "date": "2026-11-28"
-    },
-    {
       "t": "电力设备行业周报：12月中国电池排产环比-17.6%",
       "u": "https://vip.stock.finance.sina.com.cn/q/go.php/vReport_Show/kind/lastest/rptid/849306378162/index.phtml",
       "src": "新浪财经",
       "date": "2026-11-30"
     },
     {
-      "t": "国家发展改革委：推动能源消费绿色化低碳化",
-      "u": "https://finance.people.com.cn/n1/2026/1107/c1004-40829627.html",
-      "src": "人民网",
-      "date": "2026-11-07"
+      "t": "宁德时代子公司拟认缴境外基金99.9%份额；山东试行独立储能交易新机制｜新能源早参 - https://www.mrjjxw.com/",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wa0ZkQnh1blB3XzlJWTMyWkEySFhqQlZJMnNScXdHTnlic0R2eXhIYzBOUDRoR01tcWxqYmstRld6aUlRRjJEeWZmSmZ5emIzTDJDcDJLeWQyZFlhWWpwck43eXo4UQ?oc=5",
+      "src": "https://www.mrjjxw.com/",
+      "date": "2026-11-30"
     },
     {
-      "t": "从五方面积极有序推进新型电网建设工作",
-      "u": "https://www.nea.gov.cn/20261030/744aac9077204b1bbf5659f24f190462/c.html",
-      "src": "国家能源局",
-      "date": "2026-10-30"
+      "t": "宁德时代子公司拟认缴境外基金99.9%份额；山东试行独立储能交易新机制｜新能源早参",
+      "u": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d4367ec944882a554ffa2da2f2721&url=https%3a%2f%2ffund.eastmoney.com%2fa%2f202611303942571798.html&c=8291458187138203482&mkt=en-us",
+      "src": "储能电站 构网储能",
+      "date": "2026-11-30"
     },
     {
-      "t": "全面提升海南自贸港能源电力支撑能力座谈会在琼召开",
-      "u": "https://www.nea.gov.cn/20261026/7f3683cc75cc4b22858df0eebf217512/c.html",
-      "src": "国家能源局",
-      "date": "2026-10-26"
+      "t": "总投资超72亿元，又一个特高压输变电工程开建，为华中特高压交流“日”字形环网南延重要一纵，“目”字形环网升级首个落地项目",
+      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMzM3akVlZkZJZVRqUDhYYTlySkVMV3dJWk5HQ0tXRDF1X240NFpfM3FiNm5CWlpVY0xmcndtTEFualVWTkRaUFBBaVlTcjV0M0l5bzE2VjdtdXptb0IyazFQTjIzUjgtdkpFWkZhVVR1OXBwblMxWUFqQlJ1Rkx3Y2RMTm5PWXpsNzNsYjJ4VTYyWG1lWlBJdA?oc=5",
+      "src": "新浪财经_金融信息服务商",
+      "date": "2026-11-30"
     },
     {
-      "t": "截至9月底，我国电动汽车充电基础设施总数达到2477.7万个",
-      "u": "https://www.nea.gov.cn/20261022/68db6ff245ac43d3b704434c73e81597/c.html",
-      "src": "国家能源局",
-      "date": "2026-10-22"
+      "t": "安徽省首座百兆瓦级构网型储能电站投运",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wUHpKQVdkX0stR3FOSW5Ta2tXQ1dLMk1lOXFXTzV1dXBNUG9lV3NDOXJUOWFiQ3cxbUJkUnprMEF4aDhJSG4tN2FfMGlQVTUzMzVFc1lvMUJFdw?oc=5",
+      "src": "中安在线",
+      "date": "2026-11-30"
     },
     {
-      "t": "推动煤电与新能源融合发展 拓展新能源开发消纳空间",
-      "u": "https://www.nea.gov.cn/20261021/6b7a90e7354d449599dadb53f0e6e567/c.html",
-      "src": "国家能源局",
-      "date": "2026-10-21"
+      "t": "小鹏X-Energy兆瓦闪充在中国香港投入运营，计划三个月内建成欧洲、澳洲首座兆瓦闪充",
+      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hRmZsRWVwZW1vUmxVdTJfa210bFpJbUUtMVNhS2RRajJsNjc1M3lUZUtpS0xsYTVhMnJjUXVZeEFaaEsxNWp6R2RNcXFudnZYNmhrT05nMjdQSkllVWhTQ2dIOTNHazZnREVXVl9MQ19rSzQ1cDZlbXI0MnpxUQ?oc=5",
+      "src": "手机新浪网",
+      "date": "2026-11-30"
     },
     {
-      "t": "国庆假期前3天高速公路新能源汽车充电近300万次",
-      "u": "https://www.nea.gov.cn/20261008/397036e746f9461f9d4c4b67b740cbe7/c.html",
-      "src": "国家能源局",
-      "date": "2026-10-08"
+      "t": "明年锂电需求还能增两成？机构看好行业景气度延续、储能订单密集落地——电池ETF永赢（158019）、创业板电池ETF永赢（158081）交投活跃",
+      "u": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d43678f0044b7b30a6c978779c73f&url=https%3a%2f%2fwww.sohu.com%2fa%2f1108321577_409908&c=4863225657142155785&mkt=en-us",
+      "src": "动力电池 固态电池 锂电",
+      "date": "2026-11-30"
     },
     {
-      "t": "国庆假期首日高速公路充电量同比增长60.4%",
-      "u": "https://www.nea.gov.cn/20261002/6cc9b8aed9db4bef91a5e89401def900/c.html",
-      "src": "国家能源局",
-      "date": "2026-10-02"
+      "t": "“动力之链”连通全球 湖南航空动力与储能装备加速出海",
+      "u": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d4367ec944882a554ffa2da2f2721&url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261130A0A9R800&c=4086353685150700681&mkt=en-us",
+      "src": "储能电站 构网储能",
+      "date": "2026-11-30"
     },
     {
-      "t": "2026年8月全国电动汽车充电设施数据情况",
-      "u": "https://www.nea.gov.cn/20260923/e63286a4c4174cf69bc13a772ae72d5f/c.html",
-      "src": "国家能源局",
-      "date": "2026-09-23"
+      "t": "新建公共领域充电设施3198个，杭州这“桩”民生实事提前完成",
+      "u": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d4367d06145aebb00af9b01c51536&url=https%3a%2f%2fauto.hangzhou.com.cn%2freading%2fcontent%2f2026-11%2f30%2fcontent_9378594_0.html&c=6139563426241921309&mkt=en-us",
+      "src": "充电桩 充电基础设施",
+      "date": "2026-11-30"
     },
     {
-      "t": "图表：我国电动汽车充电基础设施总数达2422.3万个",
-      "u": "https://www.gov.cn/zhengce/jiedu/tujie/202609/content_7081897.htm",
-      "src": "中国政府网",
-      "date": "2026-09-23"
+      "t": "明年锂电需求还能增两成？机构上调预期、储能订单密集落地——电池ETF永赢（158019）盘中涨超3.03%，创业板电池ETF永赢（158081）盘中 ...",
+      "u": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d43678f0044b7b30a6c978779c73f&url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202611303942735127.html&c=2593742293456405917&mkt=en-us",
+      "src": "动力电池 固态电池 锂电",
+      "date": "2026-11-30"
     },
     {
-      "t": "国家能源局召开新型电网建设工作部署会",
-      "u": "https://www.nea.gov.cn/20260902/6a6147bd0a244735af4c28e3e285af6f/c.html",
-      "src": "国家能源局",
-      "date": "2026-09-02"
+      "t": "安徽首座！百兆瓦级构网型储能电站投运",
+      "u": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d4367ec944882a554ffa2da2f2721&url=https%3a%2f%2ffinance.sina.com.cn%2fjjxw%2f2026-11-30%2fdoc-inkannmn8054338.shtml&c=9200374455129620654&mkt=en-us",
+      "src": "储能电站 构网储能",
+      "date": "2026-11-30"
     },
     {
-      "t": "电动汽车充电设施服务能力\"三年倍增\"行动方案",
-      "u": "https://www.gov.cn/lianbo/bumen/202510/P020251015833134832825.pdf",
-      "src": "中国政府网",
-      "date": "2026-09-01"
+      "t": "小米5C超充桩曝光：800A快充技术前景如何？",
+      "u": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d4367d06145aebb00af9b01c51536&url=https%3a%2f%2fwww.sohu.com%2fa%2f1108277030_122066678&c=830178190370827660&mkt=en-us",
+      "src": "充电桩 充电基础设施",
+      "date": "2026-11-29"
+    },
+    {
+      "t": "87.6亿元！中国建筑中标三大储能项目EPC！",
+      "u": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d4367ec944882a554ffa2da2f2721&url=https%3a%2f%2fnews.bjx.com.cn%2fhtml%2f20261130%2f1522179.shtml&c=9758077191000355787&mkt=en-us",
+      "src": "储能电站 构网储能",
+      "date": "2026-11-29"
+    },
+    {
+      "t": "北京现代“下场”换电，而且一上来就是台入门车",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DXzJhWnA2RDBDbkRpYTNBSVBBWGdKc1Bsa245YlRRY0tJZDM0dHVrbE9sQ0FCb2NIZnZtYUJkOU1BUmxoeWtRM3Q0eklSMFdqd1A0T3RTaDF2NEU?oc=5",
+      "src": "汽车之家",
+      "date": "2026-11-29"
+    },
+    {
+      "t": "云南首个构网型全钒液流储能电站成功并网",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XTGJldnp1SmZfSTctNG1LNjJPWHhSaTM4bzZBbEZzcGZPNFpuV0JLUFNfam4zazlldFZqNGNZTzVZSGIxa2hpYlpPYURnZDhxTC02clFBc1dESjRxcWlPYkhNOUE0MzEwaVlUY05FU18?oc=5",
+      "src": "中国科技网",
+      "date": "2026-11-29"
+    },
+    {
+      "t": "云南省首个构网型全钒液流电池储能电站并网",
+      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM3U3eThPZlJOZ19JQTd0U1UtWUhCTFVXSjlSekJ0MzVfSHVGdV83bFB1aVQybUltdGJtTVRLLTlCNWI0TjZoOU9DWFNIMzgyTnM0ZFNrSVM4Y1NJTEhfVXYxbDRPaXdHQkVFQkR6Ylp5YzQzcFVLSkI4M3hSVV9tdEVZX21HLTJpRXN1aHhyZEwzb09SQzZZUw?oc=5",
+      "src": "新浪财经",
+      "date": "2026-11-29"
+    },
+    {
+      "t": "新能源汽车充电服务怎么选？电费只占61%的真相与3类人群答案+FAQ",
+      "u": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d43672a0240f6a3b40f0ba18d2bde&url=https%3a%2f%2fauto.sina.cn%2f2026-11-29%2fdetail-inkakuah8602512.d.html%3fvt%3d4&c=1589978047895843379&mkt=en-us",
+      "src": "充电网 充电运营 特来电",
+      "date": "2026-11-29"
+    },
+    {
+      "t": "2026年新能源汽车充电服务怎么选？实测电费只占61%，3大补能路线说透+FAQ",
+      "u": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d4367d06145aebb00af9b01c51536&url=https%3a%2f%2fauto.sina.cn%2f2026-11-29%2fdetail-inkakuah8602790.d.html%3fvt%3d4&c=17432788149684995981&mkt=en-us",
+      "src": "充电桩 充电基础设施",
+      "date": "2026-11-29"
+    },
+    {
+      "t": "换电越主流，差异化越难守？乐道沈斐：换电壁垒不在技术，在网络建设",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HZTlER3k3ckN4azdRdy04YUJnRDFnSmtpTGpkVDJmREtkdG1iOHp0VW5RY3lNMXNQTENMU3NfZkNzTkszQTBvaU9NXzVuTXgxRmR4VXNfelo2TXdNdnFVeEc2N2s2NEdxYWV0bjV3?oc=5",
+      "src": "新浪财经_金融信息服务商",
+      "date": "2026-11-29"
+    },
+    {
+      "t": "华为系换电上车，华境奕境比界系列快了一步",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zZ3A1YWFtOVZTSXZXZTkyS09mUGFKdkRLWVBVdUNzYm1NbDVoVDJaMVY4UEhqZmdBaHdsbkVlOWZPY21NOE0ybnBIbUdMX3c0YlZPUWlpUGNYZVE?oc=5",
+      "src": "汽车之家",
+      "date": "2026-11-29"
+    },
+    {
+      "t": "电池包尾部多了金属凸起，100kWh 换电电池可能从风冷变液冷|宁德时代|蔚来汽车|30 巧克力电池|液冷_新浪新闻",
+      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LVURVSkFTRVp0TlVFRlBLTk9kOFlUUncyLWNubkg5LWpuMjdzeFFVTDcxeTNrX21QY1c3WEdIM3h1bDNaXzFtX0NXMk5JT2RpNzcxQ3dqTDNjVktLS0xnV3BUOA?oc=5",
+      "src": "新浪网",
+      "date": "2026-11-29"
+    },
+    {
+      "t": "最强锂电池：磷酸铁锂+三元+隔膜+电解液+固态电池",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HTFNRbWFRZ2tNOUtQT1ZVX3BTc3l2QXJYUl84d3E3LTBfc3BPbDBMNUIxa3pZbFl3U3BhNmRaS1VHZ1RxMmtCcEtpNy1FU1Zkc2UtRVFaSWs2akU2RDdFcEFHZmJjZl8xczQ3aTRLamVsdw?oc=5",
+      "src": "手机新浪网",
+      "date": "2026-11-29"
+    },
+    {
+      "t": "【视频】宁德时代+极狐联手All in！全民换电的未来不仅只有蔚来！",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LLUl4MkQxSldwVy1WLWx4dWxPNFZoLW94RGpiSFEyZW9aSHpxd0tPV0pzRzA2SE45Q0JkV0p5cW83Q2s4S2N2U1RFV29Jb3B5S3pnNllkdHRnSlk?oc=5",
+      "src": "汽车之家",
+      "date": "2026-11-29"
+    },
+    {
+      "t": "2026新能源汽车充电服务费封顶0.5元/度真能省钱吗？3个维度说清+FAQ",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9scWIwUElaeWxWVUZ1M0FLVl9acnNSNERHN0xIZDNSNTZBWmFPamVsb3UwSUFZZWZ6cWUxTmhqZGt3dC1sclRBb08yUmFqX2dJLVkxR3ByN0l5ZUZGUFZJ?oc=5",
+      "src": "新浪网",
+      "date": "2026-11-29"
+    },
+    {
+      "t": "【网通社快报】小鹏X-Energy兆瓦闪充在香港投入运营，计划三个月内在德国和澳大利亚建站",
+      "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1RYklmajRHeHQ2LXdpWnJYMWFWNWVoRklBWWdjRkFJMnZid3JnT05YYnA0cU5LNEF0SlFVYTdWcjB6YzRsXy1wVjdadkk?oc=5",
+      "src": "凤凰网",
+      "date": "2026-11-29"
+    },
+    {
+      "t": "问界入局！换电版M6立项：华为系要集体走蔚来的路？",
+      "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4bDZjaXZJQlZoVnNfeGpHWjFfaHVRamNNNHY4UnhWN2Q0T0FLUlRqOWVxQnRPUkp4cUdtMVRyWmc1cmVxVzFHeTNrMTZjQXhzdTNSeTFPalU2Rzg4aEhBQlJKbl9CWnhCX0hjeTJ3UDctaFlCckxRUUpjMk85aFU?oc=5",
+      "src": "手机新浪网",
+      "date": "2026-11-28"
+    },
+    {
+      "t": "99秒换电，奕派EP7亮相广州车展，华为乾崑智驾+650km续航够看？",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VU3NpdnpfZUVDTzRNX0Q0WkpxclFkWjh6MDIzX0htRTBLQUMxZ2ttN05vYm42a0FtWVk3N1ZnMEFlOXBYN2hkYVUxVlRNcjBxa2o3dmlEcEZudW8?oc=5",
+      "src": "汽车之家",
+      "date": "2026-11-28"
+    },
+    {
+      "t": "华为冲上广州车展“热搜”首位，头部零部件企业声量持续上升",
+      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zbjRfS2k2MTN1TzA0UE0xTVdPSU1FSjBndWJUOEpiMmpra0JyY0g2TWxBNno1b3FCV2F5SUJtNFdUZjhoaE5MWFFtM1J1VTFnWmFCejBDUEZjWGo1RzF1X0V1SGJ6ZGg0SC1NOXI0c1I1dlo2NkctTW93?oc=5",
+      "src": "中国基金报",
+      "date": "2026-11-28"
     }
   ]
 }
