@@ -87,6 +87,9 @@ function parseListPage(html, baseUrl, src) {
   return out.filter(x => { const k = normKey(x.t); if (seen.has(k)) return false; seen.add(k); return true }).slice(0, 40);
 }
 
+const OFFSHORE = /news\.google\.com|\/\/[^/]*\.?google\.com|\/\/[^/]*bing\.com|goo\.gl|bit\.ly|feedproxy\.google|r\.jina\.ai|wv\.video\.qq\.com|mp\.weixin\.qq\.com\/s\?src=/i;
+const domestic = x => { const u = String(x.u || x.link || ''); return /^https?:\/\//i.test(u) && !OFFSHORE.test(u); };
+
 const normKey = t => t.replace(/\s+/g, '').slice(0, 42);
 const hot = x => {
   const s = x.src || '';
@@ -112,7 +115,8 @@ const results = await Promise.all(FEEDS.map(async f => {
 const okSources = results.filter(r => r.ok).map(r => r.f.n);
 const fresh = [];
 for (const r of results) for (const x of r.items) {
-  if (Date.now() - x.at > KEEP_DAYS * DAY || x.at > Date.now() + DAY) continue; // 丢掉过旧/未来时间
+  if (Date.now() - x.at > KEEP_DAYS * DAY || x.at > Date.now() + DAY) continue;
+  if (!domestic(x)) continue;
   fresh.push({ ...x, g: r.f.g });
 }
 console.log(`[源] 成功 ${okSources.length}/${FEEDS.length} 个；抓到 ${fresh.length} 条近 ${KEEP_DAYS} 天条目`);
@@ -126,7 +130,7 @@ if (fresh.length < 5) {
 function merge(group) {
   const pool = [
     ...fresh.filter(x => group === 'ind' ? (x.g === 'ind' || IND_KW.test(x.t)) : (x.g === 'head' && !IND_KW.test(x.t))),
-    ...(group === 'ind' ? oldInd : oldHead).filter(x => /^https?:\/\//i.test(String(x.u || x.link || ''))).map(x => ({ ...x, at: Number(x.at) || Date.parse(x.date) || 0 }))
+    ...(group === 'ind' ? oldInd : oldHead).filter(x => domestic(x)).map(x => ({ ...x, at: Number(x.at) || Date.parse(x.date) || 0 }))
   ];
   const seen = new Set(), out = [];
   for (const x of pool) {
@@ -139,11 +143,11 @@ function merge(group) {
   return out;
 }
 
-let industry = merge('ind').sort((a, b) => b.at - a.at).slice(0, MAX_INDUSTRY);
-let headline = merge('head').sort((a, b) => (b.hot - a.hot) || (b.at - a.at)).slice(0, MAX_HEADLINE);
+let industry = merge('ind').filter(domestic).sort((a, b) => b.at - a.at).slice(0, MAX_INDUSTRY);
+let headline = merge('head').filter(domestic).sort((a, b) => (b.hot - a.hot) || (b.at - a.at)).slice(0, MAX_HEADLINE);
 
 if (!industry.length) {
-  industry = fresh.filter(x => IND_KW.test(x.t)).slice(0, MAX_INDUSTRY);
+  industry = fresh.filter(x => IND_KW.test(x.t) && domestic(x)).slice(0, MAX_INDUSTRY);
 }
 
 const dateStr = ts => {
