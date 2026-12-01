@@ -1,16 +1,3 @@
-/**
- * 特来电测试工作台 · 每日新闻生成器
- * ------------------------------------------------------------------
- * 零第三方依赖：只用 Node 20+ 内置的 fetch / fs / path。
- * 每天由 GitHub Actions 调用一次，抓关键词新闻源 → 生成 site/news.json。
- * 页面读的是同源 news.json，国内浏览器不需要访问任何境外站点。
- *
- * 设计原则：
- *  1) 多源并行、单个失败不影响整体；
- *  2) 抓不到新数据时「不覆盖」已有 news.json，绝不把好数据冲成空；
- *  3) 与历史数据合并，保证右栏始终有足够条目；
- *  4) 所有条目带真实标题、真实链接、真实来源、真实日期，不编造。
- */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -24,26 +11,10 @@ const MAX_HEADLINE = 20;
 
 const IND_KW = /充电桩|充电站|充电设施|充电基础设施|充电网络|充电网|充电运营|充电运营商|充电模块|充电枪|充电堆|充电终端|充电量|充电负荷|充电服务|充换电|换电|超充|闪充|兆瓦|液冷|V2G|车网互动|光储充|有序充电|虚拟电厂|补能|新能源车|新能源汽车|电动汽车|电动车|整车|动力电池|锂电池|磷酸铁锂|三元锂|固态电池|电池包|电池管理|电池回收|BMS|储能|构网|电驱|电控|三电|功率半导体|IGBT|SiC|碳化硅|特来电|特锐德|星星充电|云快充|小桔充电|新电途|蔚来|宁德时代|比亚迪|华为数字能源|华为乾崑|国家电网|南方电网|充电联盟|CCC|3C认证|碳中和|光伏|风电|绿电|电力市场|电价|电动重卡|重卡|公交电动化|能源互联网|充电|换电|锂电|电芯|碳酸锂|渗透率|乘联会|以旧换新/i;
 
-const GNEWS = q => `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=zh-CN&gl=CN&ceid=CN:zh-Hans`;
-const BING = q => `https://www.bing.com/news/search?q=${encodeURIComponent(q)}&format=rss`;
-
-const IND_QUERIES = [
-  '充电桩 充电基础设施', '充电网 充电运营 特来电', '动力电池 固态电池 锂电',
-  '储能电站 构网储能', '新能源汽车 销量 政策', '超充 液冷 兆瓦充电',
-  '换电 蔚来 宁德时代', 'V2G 车网互动 虚拟电厂', '光储充 充电站',
-  '中国充电联盟 充电设施数据', '电动重卡 补能', '光伏 绿电 电价',
-  'EV charging station', 'EV battery energy storage'
-];
-const HEAD_QUERIES = [
-  '今日要闻 国内', '财经要闻 今日', '科技新闻 今日', '政策 发布 今日'
-];
-
 const FEEDS = [
-  ...IND_QUERIES.map(q => ({ u: GNEWS(q), g: 'ind', n: 'Google·' + q })),
-  ...HEAD_QUERIES.map(q => ({ u: GNEWS(q), g: 'head', n: 'Google·' + q })),
-  ...IND_QUERIES.slice(0, 6).map(q => ({ u: BING(q), g: 'ind', n: 'Bing·' + q })),
-  { u: 'http://www.chinanews.com.cn/rss/scroll-news.xml', g: 'head', n: '中新网·滚动' },
-  { u: 'http://www.gov.cn/pushinfo/v150203/rss.xml', g: 'head', n: '中国政府网·政策' }
+  { u: 'http://www.chinanews.com.cn/rss/scroll-news.xml', g: 'head', n: '中新网·滚动',     kind: 'rss'  },
+  { u: 'http://www.gov.cn/pushinfo/v150203/rss.xml',      g: 'head', n: '中国政府网·政策', kind: 'rss'  },
+  { u: 'https://www.nea.gov.cn/xwzx/index.htm',           g: 'head', n: '国家能源局·要闻', kind: 'page' }
 ];
 
 const decode = s => String(s || '')
@@ -92,6 +63,30 @@ async function get(u, timeout = 12000) {
   } catch { return null; }
 }
 
+function parseListPage(html, baseUrl, src) {
+  const out = [];
+  const liRe = /<li[^>]*>([\s\S]*?)<\/li>/gi;
+  for (const m of html.matchAll(liRe)) {
+    const b = m[1];
+    const a = b.match(/<a[^>]+href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/i);
+    if (!a) continue;
+    const title = decode(a[2]);
+    if (title.length < 8) continue;
+    let u = '';
+    try { u = new URL(a[1], baseUrl).href } catch { continue }
+    const host = (() => { try { return new URL(u).host } catch { return '' } })();
+    if (!/nea\.gov\.cn|gov\.cn|chinanews\.com\.cn/.test(host)) continue;
+    if (!/\/\d{8}\/|\/\d{6}\/|\.s?html?(\?|$)/i.test(u)) continue;
+    const dm = b.match(/(20\d{2})[-/年.](\d{1,2})[-/月.](\d{1,2})/) || u.match(/\/(20\d{2})(\d{2})(\d{2})\//);
+    if (!dm) continue;
+    const at = Date.UTC(+dm[1], +dm[2] - 1, +dm[3], 0, 0, 0);
+    if (Number.isNaN(at)) continue;
+    out.push({ t: title, u, src, at });
+  }
+  const seen = new Set();
+  return out.filter(x => { const k = normKey(x.t); if (seen.has(k)) return false; seen.add(k); return true }).slice(0, 40);
+}
+
 const normKey = t => t.replace(/\s+/g, '').slice(0, 42);
 const hot = x => {
   const s = x.src || '';
@@ -106,9 +101,11 @@ const oldHead = Array.isArray(old.headline) ? old.headline : [];
 const oldInd = Array.isArray(old.industry) ? old.industry : [];
 
 const results = await Promise.all(FEEDS.map(async f => {
-  const xml = await get(f.u);
-  if (!xml) return { f, items: [], ok: false };
-  const items = parseRSS(xml, f.n.replace(/^Google·|^Bing·/, ''));
+  const body = await get(f.u);
+  if (!body) return { f, items: [], ok: false };
+  const items = f.kind === 'page'
+    ? parseListPage(body, f.u, f.n)
+    : parseRSS(body, f.n);
   return { f, items, ok: items.length > 0 };
 }));
 
