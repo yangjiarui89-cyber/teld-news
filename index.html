@@ -1061,7 +1061,7 @@ function fmtWhen(at,full){
   const hm=`${pad(d.getHours())}:${pad(d.getMinutes())}`;
   return dkey(d)===today()?`今天 ${hm}`:`${pad(d.getMonth()+1)}/${pad(d.getDate())} ${hm}`;
 }
-const BAD_NEWS_HOST=/wv\.video\.qq\.com|mp\.weixin\.qq\.com\/s\?src=/i;
+const BAD_NEWS_HOST=/news\.google\.com|\/\/[^/]*\.?google\.com|\/\/[^/]*bing\.com|goo\.gl|bit\.ly|feedproxy\.google|r\.jina\.ai|wv\.video\.qq\.com|mp\.weixin\.qq\.com\/s\?src=/i;
 function newsLink(x,counts){
   const raw=x.u?safeUrl(x.u):'';
   const bad=!raw||BAD_NEWS_HOST.test(raw)||(counts.get(raw)||0)>1;
