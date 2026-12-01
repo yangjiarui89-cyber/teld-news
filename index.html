@@ -965,6 +965,7 @@ function mergeNews(a,b,cap){
   [...a,...b].forEach(x=>{const k=x.t.replace(/\s+/g,'').slice(0,42);if(!m.has(k))m.set(k,x)});
   return [...m.values()].slice(0,cap||30);
 }
+let newsMeta={ok:false,gen:'',src:''};
 async function loadNewsJSON(){
   const gh=String(state.githubUser||'').trim()
     .replace(/^https?:\/\/github\.com\//i,'').replace(/\/.*$/,'').replace(/[^A-Za-z0-9_-]/g,'');
@@ -986,15 +987,23 @@ async function loadNewsJSON(){
         at:parseDate(x.at||x.date)||Date.now(),src:x.src||(ind?'充电行业资讯':'今日头条'),
         hot:x.hot,ind,live:true})).filter(x=>x.t);
       const out=[...map(j.headline,false),...map(j.industry,true)];
-      if(out.length)return out;
+      if(out.length){
+        const g=j.generatedAt?String(j.generatedAt).slice(5,16).replace('T',' '):'';
+        newsMeta={ok:true,gen:g,src:u.startsWith('http')?'GitHub 仓库':'同源文件'};
+        return out;
+      }
     }catch(e){}
   }
+  newsMeta={ok:false,gen:'',src:''};
   return [];
 }
 async function refreshFeeds(force,silent){
   if(feedBusy)return;
   feedBusy=true;
+  const btn=$('#reportRefresh'), bLabel=btn?btn.textContent:'↻ 刷新资讯';
+  if(force&&btn){btn.textContent='↻ 拉取中…';btn.disabled=true}
   if(!silent){feedLoading=true;renderReport()}
+  let msg='';
   try{
     const feeds=[...new Set([...(state.feeds.headline||[]),...(state.feeds.industry||[])])].filter(u=>/^https?:\/\//i.test(u)).slice(0,9);
     const [local,res]=await Promise.all([loadNewsJSON(),Promise.all(feeds.map(fetchOne))]);
@@ -1009,19 +1018,39 @@ async function refreshFeeds(force,silent){
       const localHead=local.filter(x=>!x.ind), localInd=local.filter(x=>x.ind);
       const rss=res.flat();
       const isInd=x=>x.ind||(kw&&kw.test(x.t));
-      const industry=[...localInd,...rss.filter(isInd)];
-      const headPool=localHead.length?localHead:rss.filter(x=>!isInd(x));
+      const clean=a=>(a||[]).filter(x=>{const r=x.u?safeUrl(x.u):'';return r&&!BAD_NEWS_HOST.test(r)});
+      const industry=clean([...localInd,...rss.filter(isInd)]);
+      const headPool=clean(localHead.length?localHead:rss.filter(x=>!isInd(x)));
       const cur=state.feedCache||{headline:[],industry:[]};
+      const curHead=clean(cur.headline),curInd=clean(cur.industry);
+      const sig=a=>new Set((a||[]).map(x=>x.t.replace(/\s+/g,'').slice(0,42)));
+      const before=new Set([...sig(curHead),...sig(curInd)]);
       state.feedCache={at:Date.now(),builtin:false,ok:true,
-        headline:mergeNews(localHead.length?[]:(cur.headline||[]),headPool.slice(0,30),30),
-        industry:mergeNews(cur.industry||[],industry.slice(0,40),40)};
+        headline:mergeNews(localHead.length?[]:curHead,headPool.slice(0,30),30),
+        industry:mergeNews(curInd,industry.slice(0,40),40)};
+      const after=new Set([...sig(state.feedCache.headline),...sig(state.feedCache.industry)]);
+      const added=[...after].filter(k=>!before.has(k)).length;
       store();
-      if(force)toast('已拉取最新资讯，两栏已重新排序');
-    }else if(force&&!silent)toast('公共通道暂不可达，已保留原有资讯');
-  }catch(e){}
+      msg=newsMeta.ok
+        ? `已刷新 · 新增 ${added} 条 · 数据 ${newsMeta.gen||'内置数据'}${newsMeta.src?'（'+newsMeta.src+'）':''}`
+        : `未读到 news.json（站点不可用或文件未部署）· 新增 ${added} 条 · 当前主要是内置快照`;
+    }else{
+      msg=newsMeta.ok
+        ? '已连接数据文件，本次没有新条目'
+        : '未读到 news.json，公开源也没取到内容，已保留内置快照';
+    }
+  }catch(e){msg='刷新未成功，已保留原有资讯'}
   finally{
     feedBusy=false;feedLoading=false;
     renderReport();
+    if(force){
+      if(btn){
+        btn.textContent='✓ 已刷新 '+new Date().toTimeString().slice(0,5);
+        btn.disabled=false;
+        setTimeout(()=>{if(document.body.contains(btn))btn.textContent=bLabel},2400);
+      }
+      toast(msg);
+    }
   }
 }
 
@@ -1042,6 +1071,18 @@ function newsRows(key){
   const cache=state.feedCache||{headline:[],industry:[]};
   const mine=(state.manual[key]||[]).map(x=>({id:x.id,t:x.t,u:x.u,at:x.at||Date.now(),src:'手动补录',mine:true,hot:999}));
   let items=[...(cache[key]||[]),...mine],staleNote='';
+  const uCnt=new Map();
+  items.forEach(x=>{const r=x.u?safeUrl(x.u):'';if(r&&!BAD_NEWS_HOST.test(r))uCnt.set(r,(uCnt.get(r)||0)+1)});
+  items=items.filter(x=>{const r=x.u?safeUrl(x.u):'';return r&&!BAD_NEWS_HOST.test(r)&&uCnt.get(r)===1});
+  const seedRows=key==='headline'?SEED.headline:SEED.industry;
+  const need=key==='headline'?15:20;
+  if(items.length<need){
+    const keys=new Set(items.map(x=>x.t.replace(/\s+/g,'').slice(0,42)));
+    seedRows.forEach(x=>{
+      const k=x.t.replace(/\s+/g,'').slice(0,42);
+      if(!keys.has(k)){keys.add(k);items.push({...x})}
+    });
+  }
   if(key==='headline'){
     const td=items.filter(x=>x.at&&dkey(new Date(x.at))===today());
     if(td.length)items=td;
@@ -1054,14 +1095,6 @@ function newsRows(key){
   }else{
     const MIN=20,MAX=30;
     items=items.filter(x=>x.at).sort((a,b)=>(b.at||0)-(a.at||0));
-    if(items.length<MIN){
-      const keys=new Set(items.map(x=>x.t.replace(/\s+/g,'').slice(0,42)));
-      SEED.industry.forEach(x=>{
-        const k=x.t.replace(/\s+/g,'').slice(0,42);
-        if(!keys.has(k)){keys.add(k);items.push({...x})}
-      });
-      items.sort((a,b)=>(b.at||0)-(a.at||0));
-    }
     const td=items.filter(x=>dkey(new Date(x.at))===today());
     items=items.slice(0,Math.min(items.length,Math.min(MAX,Math.max(MIN,td.length))));
   }
