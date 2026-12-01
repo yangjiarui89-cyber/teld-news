@@ -9,17 +9,25 @@ const KEEP_DAYS = 4;          // 只保留最近 4 天的新闻
 const MAX_INDUSTRY = 30;
 const MAX_HEADLINE = 20;
 
-const IND_KW = /充电桩|充电站|充电设施|充电基础设施|充电网络|充电网|充电运营|充电运营商|充电模块|充电枪|充电堆|充电终端|充电量|充电负荷|充电服务|充换电|换电|超充|闪充|兆瓦|液冷|V2G|车网互动|光储充|有序充电|虚拟电厂|补能|新能源车|新能源汽车|电动汽车|电动车|整车|动力电池|锂电池|磷酸铁锂|三元锂|固态电池|电池包|电池管理|电池回收|BMS|储能|构网|电驱|电控|三电|功率半导体|IGBT|SiC|碳化硅|特来电|特锐德|星星充电|云快充|小桔充电|新电途|蔚来|宁德时代|比亚迪|华为数字能源|华为乾崑|国家电网|南方电网|充电联盟|CCC|3C认证|碳中和|光伏|风电|绿电|电力市场|电价|电动重卡|重卡|公交电动化|能源互联网|充电|换电|锂电|电芯|碳酸锂|渗透率|乘联会|以旧换新|石油|油价|成品油|燃油|天然气|油气|电力|电网|用电|发电|能源|核能|核技术|电碳|碳市场|锂矿|原材料|汽车产业|轮胎|新能源/i;
-const EXCLUDE_KW = /金价|黄金|A股|股价|航线|钢铁业|楼市|房价|奢侈品|影视|综艺|明星|接受审查调查|被查|落马|纪律审查|监察调查/i;
+const IND_KW = /充电桩|充电站|充电设施|充电基础设施|充电网络|充电网|充电运营|充电运营商|充电模块|充电枪|充电堆|充电终端|充电量|充电负荷|充电服务|充换电|换电|超充|闪充|兆瓦|液冷|V2G|车网互动|光储充|有序充电|虚拟电厂|补能|新能源车|新能源汽车|电动汽车|电动车|整车|动力电池|锂电池|磷酸铁锂|三元锂|固态电池|电池包|电池管理|电池回收|BMS|储能|构网|电驱|电控|三电|功率半导体|IGBT|SiC|碳化硅|特来电|特锐德|星星充电|云快充|小桔充电|新电途|蔚来|宁德时代|比亚迪|华为数字能源|华为乾崑|国家电网|南方电网|充电联盟|CCC|3C认证|碳中和|光伏|风电|绿电|电力市场|电价|电力|电网|用电|发电|电动重卡|重卡|公交电动化|能源互联网|锂电|电芯|碳酸锂|锂矿|电碳|碳市场|渗透率|乘联会|以旧换新/i;
+const EXCLUDE_KW = /金价|黄金|A股|股价|航线|钢铁业|楼市|房价|奢侈品|影视|综艺|明星|接受审查调查|被查|落马|纪律审查|监察调查|石油|油价|成品油|燃油|天然气|油气|欧佩克|OPEC|石化|冬供|白色石油|核技术|核能|轮胎|原材料|煤炭/i;
 
 const FEEDS = [
-  { u: 'http://www.chinanews.com.cn/rss/scroll-news.xml', g: 'head', n: '中新网·滚动',     kind: 'rss'  },
-  { u: 'http://www.chinanews.com.cn/rss/finance.xml',     g: 'head', n: '中新网·财经',     kind: 'rss'  },
-  { u: 'http://www.gov.cn/pushinfo/v150203/rss.xml',      g: 'head', n: '中国政府网·政策', kind: 'rss'  },
-  { u: 'https://www.nea.gov.cn/xwzx/index.htm',           g: 'head', n: '国家能源局·要闻', kind: 'page' },
-  { u: 'http://www.ce.cn/cysc/ny/',                      g: 'ind',  n: '中国经济网·能源', kind: 'page' },
-  { u: 'https://www.news.cn/auto/',                      g: 'ind',  n: '新华网·汽车',     kind: 'page' },
-  { u: 'https://www.ndrc.gov.cn/xwdt/xwfb/',             g: 'ind',  n: '国家发展改革委',   kind: 'page' }
+  { u: 'http://www.chinanews.com.cn/rss/scroll-news.xml',  n: '中新网·滚动',       kind: 'rss'  },
+  { u: 'http://www.chinanews.com.cn/rss/finance.xml',      n: '中新网·财经',       kind: 'rss'  },
+  { u: 'http://www.chinanews.com.cn/rss/world.xml',        n: '中新网·国际',       kind: 'rss'  },
+  { u: 'http://www.chinanews.com.cn/rss/china.xml',        n: '中新网·国内',       kind: 'rss'  },
+  { u: 'http://www.gov.cn/pushinfo/v150203/rss.xml',       n: '中国政府网·政策',   kind: 'rss'  },
+  { u: 'https://www.nea.gov.cn/xwzx/index.htm',            n: '国家能源局·要闻',   kind: 'page' },
+  { u: 'https://prpq.nea.gov.cn/hyzx/',                   n: '国家能源局·子站',   kind: 'page' },
+  { u: 'https://www.news.cn/auto/',                       n: '新华网·汽车',       kind: 'page' },
+  { u: 'https://www.news.cn/energy/',                     n: '新华网·能源',       kind: 'page' },
+  { u: 'https://www.news.cn/tech/',                       n: '新华网·科技',       kind: 'page' },
+  { u: 'http://www.ce.cn/cysc/ny/',                       n: '中国经济网·能源',   kind: 'page' },
+  { u: 'http://www.ce.cn/cysc/ny/gdxw/',                  n: '中国经济网·能源快讯', kind: 'page' },
+  { u: 'http://www.ce.cn/cysc/newmain/yc/jsxw/',          n: '中国经济网·产经',   kind: 'page' },
+  { u: 'http://www.ce.cn/',                               n: '中国经济网·首页',   kind: 'page' },
+  { u: 'https://www.ndrc.gov.cn/xwdt/xwfb/',              n: '国家发展改革委',     kind: 'page' }
 ];
 
 const decode = s => String(s || '')
@@ -122,11 +130,10 @@ const fresh = [];
 for (const r of results) for (const x of r.items) {
   if (Date.now() - x.at > KEEP_DAYS * DAY || x.at > Date.now() + DAY) continue;
   if (!domestic(x)) continue;
-  if (r.f.g === 'ind' && (!IND_KW.test(x.t) || EXCLUDE_KW.test(x.t))) continue;
-  fresh.push({ ...x, g: r.f.g });
+  fresh.push({ ...x, src: x.src || r.f.n });
 }
 console.log(`[源] 成功 ${okSources.length}/${FEEDS.length} 个；抓到 ${fresh.length} 条近 ${KEEP_DAYS} 天条目`);
-if (okSources.length) console.log('[源] 成功列表:', okSources.slice(0, 8).join(' | '));
+if (okSources.length) console.log('[源] 成功列表:', okSources.join(' | '));
 
 if (fresh.length < 5) {
   console.warn('[保护] 本次有效条目不足 5 条，保留原有 news.json 不覆盖，避免把数据冲空。');
@@ -135,7 +142,7 @@ if (fresh.length < 5) {
 
 function merge(group) {
   const pool = [
-    ...fresh.filter(x => group === 'ind' ? (IND_KW.test(x.t) && !EXCLUDE_KW.test(x.t)) : (x.g === 'head' && !IND_KW.test(x.t))),
+    ...fresh.filter(x => group === 'ind' ? (IND_KW.test(x.t) && !EXCLUDE_KW.test(x.t)) : (!IND_KW.test(x.t) && !EXCLUDE_KW.test(x.t))),
     ...(group === 'ind' ? oldInd : oldHead)
       .filter(x => domestic(x) && (group !== 'ind' || (IND_KW.test(x.t) && !EXCLUDE_KW.test(x.t))))
       .map(x => ({ ...x, at: Number(x.at) || Date.parse(x.date) || 0 }))
@@ -151,17 +158,20 @@ function merge(group) {
   return out;
 }
 
+const dateStr = ts => {
+  const d = new Date(ts + 8 * 3600000);
+  return d.toISOString().slice(0, 10);
+};
+const todayStr = dateStr(Date.now());
 let industry = merge('ind').filter(domestic).sort((a, b) => b.at - a.at).slice(0, MAX_INDUSTRY);
-let headline = merge('head').filter(domestic).sort((a, b) => (b.hot - a.hot) || (b.at - a.at)).slice(0, MAX_HEADLINE);
+let headline = merge('head').filter(domestic)
+  .sort((a, b) => (Number(dateStr(b.at) === todayStr) - Number(dateStr(a.at) === todayStr)) || (b.hot - a.hot) || (b.at - a.at))
+  .slice(0, MAX_HEADLINE);
 
 if (!industry.length) {
   industry = fresh.filter(x => IND_KW.test(x.t) && !EXCLUDE_KW.test(x.t) && domestic(x)).slice(0, MAX_INDUSTRY);
 }
 
-const dateStr = ts => {
-  const d = new Date(ts + 8 * 3600000); // 统一按北京时间输出日期
-  return d.toISOString().slice(0, 10);
-};
 const payload = {
   generatedAt: new Date().toISOString(),
   sources: okSources,
