@@ -1070,7 +1070,7 @@ function newsLink(x,counts){
 function newsRows(key){
   const cache=state.feedCache||{headline:[],industry:[]};
   const mine=(state.manual[key]||[]).map(x=>({id:x.id,t:x.t,u:x.u,at:x.at||Date.now(),src:'手动补录',mine:true,hot:999}));
-  let items=[...(cache[key]||[]),...mine],staleNote='';
+  let items=[...(cache[key]||[]),...mine];
   const uCnt=new Map();
   items.forEach(x=>{const r=x.u?safeUrl(x.u):'';if(r&&!BAD_NEWS_HOST.test(r))uCnt.set(r,(uCnt.get(r)||0)+1)});
   items=items.filter(x=>{const r=x.u?safeUrl(x.u):'';return r&&!BAD_NEWS_HOST.test(r)&&uCnt.get(r)===1});
@@ -1085,12 +1085,7 @@ function newsRows(key){
   }
   if(key==='headline'){
     const td=items.filter(x=>x.at&&dkey(new Date(x.at))===today());
-    if(td.length)items=td;
-    else{
-      items=items.filter(x=>x.at);
-      const latest=items.reduce((m,x)=>Math.max(m,x.at||0),0);
-      if(latest)staleNote=`<div class="nrow stale"><span class="ni">!</span><div class="nb"><span class="nt">今天暂无新头条</span><div class="nm">以下为 <b>${esc(dkey(new Date(latest)))}</b> 最新一批 · 仍按热度排列 · 点 ↻ 可重新拉取</div></div></div>`;
-    }
+    items=td.length?td:items.filter(x=>x.at);
     items.sort((a,b)=>(b.hot??hotFor(b))-(a.hot??hotFor(a))||(b.at||0)-(a.at||0));
   }else{
     const MIN=20,MAX=30;
@@ -1101,7 +1096,7 @@ function newsRows(key){
   if(!items.length)return `<div class="nrow err"><span class="ni">!</span><div class="nb"><span class="nt">${key==='headline'?'暂无头条':'暂无内容'}</span><div class="nm">点上方「↻ 刷新资讯」重新拉取</div></div></div>`;
   const counts=new Map();
   items.forEach(x=>{const r=x.u?safeUrl(x.u):'';if(r)counts.set(r,(counts.get(r)||0)+1)});
-  return staleNote+items.map((x,i)=>{
+  return items.map((x,i)=>{
     const lk=newsLink(x,counts);
     const title=lk.plain?`<span class="nt">${esc(x.t)}</span>`
       :`<a class="nt" href="${esc(lk.u)}" ${openAttrs()} data-u="${esc(lk.u)}" data-n="${esc(x.t)}">${esc(x.t)}</a>`;
