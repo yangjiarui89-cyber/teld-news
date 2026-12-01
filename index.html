@@ -558,11 +558,11 @@ const SEED={
  {t:'（经济观察）绿电赋能县域转型 东北产粮大县"换道超车"',u:'https://www.chinanews.com.cn/sh/2026/11-30/10740122.shtml',src:'中国新闻网',at:ts('2026-11-30')},
  {t:'锂电产业再添风险管理"压舱石"',u:'http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261201_3315569.shtml',src:'中国经济网',at:ts('2026-12-01')},
  {t:'电碳协同助力湖北"精准"建设省域美丽中国先行区',u:'http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261201_3315527.shtml',src:'中国经济网',at:ts('2026-12-01')},
- {t:'核技术应用正成为中国科技"新名片"',u:'http://www.ce.cn/cysc/ny/gdxw/202612/t20261201_3315849.shtml',src:'中国经济网',at:ts('2026-12-01')},
+ {t:'到2030年，全国新型储能装机规模达3亿千瓦',u:'https://www.nea.gov.cn/20261120/8f833c3deac0491184f168bef2ac4e07/c.html',src:'国家能源局',at:ts('2026-11-20')},
  {t:'谭洪江：从五方面积极有序推进新型电网建设工作',u:'https://www.nea.gov.cn/20261030/744aac9077204b1bbf5659f24f190462/c.html',src:'国家能源局',at:ts('2026-10-30')},
  {t:'雷克萨斯：以全球匠心为底色，以本土需求为导向',u:'https://www.news.cn/auto/20261128/60dbcfe3a48243a3b2243ef1c4348bc4/c.html',src:'新华网',at:ts('2026-11-28')},
  {t:'全面提升海南自贸港能源电力支撑能力座谈会在琼召开',u:'https://www.nea.gov.cn/20261026/7f3683cc75cc4b22858df0eebf217512/c.html',src:'国家能源局',at:ts('2026-10-26')},
- {t:'2026年11月26日国内成品油价格调整',u:'https://www.ndrc.gov.cn/xwdt/xwfb/202611/t20261126_1409082.html',src:'国家发展改革委',at:ts('2026-11-26')},
+ {t:'全球最大绿电交易市场开市',u:'https://www.nea.gov.cn/20261127/89e23276b17f44e298657122d55723b1/c.html',src:'国家能源局',at:ts('2026-11-27')},
  {t:'截至9月底，我国电动汽车充电基础设施总数达到2477.7万个',u:'https://www.nea.gov.cn/20261022/68db6ff245ac43d3b704434c73e81597/c.html',src:'国家能源局',at:ts('2026-10-22')},
  {t:'推动煤电与新能源融合发展 拓展新能源开发消纳空间',u:'https://www.nea.gov.cn/20261021/6b7a90e7354d449599dadb53f0e6e567/c.html',src:'国家能源局',at:ts('2026-10-21')},
  {t:'国庆假期高速公路新能源汽车日均充电量同比增长51.42%',u:'https://www.nea.gov.cn/20261008/1c0a3aeb34684c4f98e78109ddd6ddec/c.html',src:'国家能源局',at:ts('2026-10-08')},
@@ -1030,11 +1030,11 @@ async function refreshFeeds(force,silent){
       const localHead=local.filter(x=>!x.ind), localInd=local.filter(x=>x.ind);
       const rss=res.flat();
       const isInd=x=>x.ind||(kw&&kw.test(x.t));
-      const clean=a=>(a||[]).filter(x=>{const r=x.u?safeUrl(x.u):'';return r&&okNewsHost(r)});
+      const clean=(a,k)=>(a||[]).filter(x=>okNews(x,k));
       const industry=clean([...localInd,...rss.filter(isInd)]);
       const headPool=clean(localHead.length?localHead:rss.filter(x=>!isInd(x)));
       const cur=state.feedCache||{headline:[],industry:[]};
-      const curHead=clean(cur.headline),curInd=clean(cur.industry);
+      const curHead=clean(cur.headline,'headline'),curInd=clean(cur.industry,'industry');
       const sig=a=>new Set((a||[]).map(x=>x.t.replace(/\s+/g,'').slice(0,42)));
       const before=new Set([...sig(curHead),...sig(curInd)]);
       state.feedCache={at:Date.now(),builtin:false,ok:true,
@@ -1076,9 +1076,11 @@ function fmtWhen(at,full){
 const NEWS_ALLOW=/(^|\.)(nea\.gov\.cn|prpq\.nea\.gov\.cn|gov\.cn|chinanews\.com\.cn|people\.com\.cn|news\.cn|xinhuanet\.com|ce\.cn|cnr\.cn|ndrc\.gov\.cn|miit\.gov\.cn|cctv\.com|cnenergynews\.cn)$/i;
 const BAD_NEWS_HOST=/news\.google\.com|google\.com|bing\.com|goo\.gl|bit\.ly|feedproxy\.google|r\.jina\.ai|wv\.video\.qq\.com|mp\.weixin\.qq\.com\/s\?src=|sina\.cn|sina\.com\.cn/i;
 function okNewsHost(u){try{return NEWS_ALLOW.test(new URL(u).hostname)&&!BAD_NEWS_HOST.test(u)}catch(e){return false}}
+const IND_EXCLUDE=/金价|黄金|A股|股价|航线|钢铁业|楼市|房价|奢侈品|影视|综艺|明星|接受审查调查|被查|落马|纪律审查|监察调查|石油|油价|成品油|燃油|天然气|油气|欧佩克|OPEC|石化|冬供|白色石油|核技术|核能|轮胎|原材料|煤炭/i;
+const okNews=(x,key)=>{const r=x.u?safeUrl(x.u):'';return r&&okNewsHost(r)&&(key!=='industry'||!IND_EXCLUDE.test(String(x.t||'')))};
 function newsLink(x,counts){
   const raw=x.u?safeUrl(x.u):'';
-  const bad=!raw||!okNewsHost(raw)||BAD_NEWS_HOST.test(raw)||(counts.get(raw)||0)>1;
+  const bad=!raw||!okNewsHost(raw)||(counts.get(raw)||0)>1;
   return {u:bad?'':raw,plain:bad};
 }
 function newsRows(key){
@@ -1086,8 +1088,8 @@ function newsRows(key){
   const mine=(state.manual[key]||[]).map(x=>({id:x.id,t:x.t,u:x.u,at:x.at||Date.now(),src:'手动补录',mine:true,hot:999}));
   let items=[...(cache[key]||[]),...mine];
   const uCnt=new Map();
-  items.forEach(x=>{const r=x.u?safeUrl(x.u):'';if(r&&okNewsHost(r))uCnt.set(r,(uCnt.get(r)||0)+1)});
-  items=items.filter(x=>{const r=x.u?safeUrl(x.u):'';return r&&okNewsHost(r)&&uCnt.get(r)===1});
+  items.forEach(x=>{const r=x.u?safeUrl(x.u):'';if(okNews(x,key))uCnt.set(r,(uCnt.get(r)||0)+1)});
+  items=items.filter(x=>okNews(x,key)&&uCnt.get(safeUrl(x.u))===1);
   const seedRows=key==='headline'?SEED.headline:SEED.industry;
   const need=key==='headline'?15:30;
   if(items.length<need){
