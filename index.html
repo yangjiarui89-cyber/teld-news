@@ -1076,7 +1076,7 @@ function fmtWhen(at,full){
 const NEWS_ALLOW=/(^|\.)(nea\.gov\.cn|prpq\.nea\.gov\.cn|gov\.cn|chinanews\.com\.cn|people\.com\.cn|news\.cn|xinhuanet\.com|ce\.cn|cnr\.cn|ndrc\.gov\.cn|miit\.gov\.cn|cctv\.com|cnenergynews\.cn)$/i;
 const BAD_NEWS_HOST=/news\.google\.com|google\.com|bing\.com|goo\.gl|bit\.ly|feedproxy\.google|r\.jina\.ai|wv\.video\.qq\.com|mp\.weixin\.qq\.com\/s\?src=|sina\.cn|sina\.com\.cn/i;
 function okNewsHost(u){try{return NEWS_ALLOW.test(new URL(u).hostname)&&!BAD_NEWS_HOST.test(u)}catch(e){return false}}
-const IND_EXCLUDE=/金价|黄金|A股|股价|航线|钢铁业|楼市|房价|奢侈品|影视|综艺|明星|接受审查调查|被查|落马|纪律审查|监察调查|石油|油价|成品油|燃油|天然气|油气|欧佩克|OPEC|石化|冬供|白色石油|核技术|核能|轮胎|原材料|煤炭/i;
+const IND_EXCLUDE=/金价|黄金|A股|股价|航线|钢铁业|楼市|房价|奢侈品|影视|综艺|明星|接受审查调查|被查|落马|纪律审查|监察调查|石油|油价|成品油|燃油|天然气|油气|欧佩克|OPEC|石化|冬供|白色石油|核技术|核能|轮胎|原材料|煤炭|酒后|酒驾|醉驾|驾驶证|驾照|消分|扣分|交管|交通违法|违法|犯罪|诈骗|警方|治安|刑事|拘留|事故|头盔|电动自行车|两轮|三轮|闯红灯|逆行|罚款|通报|整治|查处|违规|失信/i;
 const okNews=(x,key)=>{const r=x.u?safeUrl(x.u):'';return r&&okNewsHost(r)&&(key!=='industry'||!IND_EXCLUDE.test(String(x.t||'')))};
 function newsLink(x,counts){
   const raw=x.u?safeUrl(x.u):'';
