@@ -9,24 +9,24 @@ const KEEP_DAYS = 4;          // 只保留最近 4 天的新闻
 const MAX_INDUSTRY = 30;
 const MAX_HEADLINE = 20;
 
-const IND_KW = /充电桩|充电站|充电设施|充电基础设施|充电网络|充电网|充电运营|充电运营商|充电模块|充电枪|充电堆|充电终端|充电量|充电负荷|充电服务|充换电|换电|超充|闪充|兆瓦|液冷|V2G|车网互动|光储充|有序充电|虚拟电厂|补能|新能源车|新能源汽车|电动汽车|电动车|整车|动力电池|锂电池|磷酸铁锂|三元锂|固态电池|电池包|电池管理|电池回收|BMS|储能|构网|电驱|电控|三电|功率半导体|IGBT|SiC|碳化硅|特来电|特锐德|星星充电|云快充|小桔充电|新电途|蔚来|宁德时代|比亚迪|华为数字能源|华为乾崑|国家电网|南方电网|充电联盟|CCC|3C认证|碳中和|光伏|风电|绿电|电力市场|电价|电力|电网|用电|发电|电动重卡|重卡|公交电动化|能源互联网|锂电|电芯|碳酸锂|锂矿|电碳|碳市场|渗透率|乘联会|以旧换新/i;
-const EXCLUDE_KW = /金价|黄金|A股|股价|航线|钢铁业|楼市|房价|奢侈品|影视|综艺|明星|接受审查调查|被查|落马|纪律审查|监察调查|石油|油价|成品油|燃油|天然气|油气|欧佩克|OPEC|石化|冬供|白色石油|核技术|核能|轮胎|原材料|煤炭/i;
+const IND_KW = /充电桩|充电站|充电设施|充电基础设施|充电网络|充电网|充电运营|充电运营商|充电模块|充电枪|充电堆|充电终端|充电量|充电负荷|充电服务|充换电|换电|超充|闪充|兆瓦|液冷|V2G|车网互动|光储充|有序充电|虚拟电厂|补能|新能源车|新能源汽车|电动汽车|整车|动力电池|锂电池|磷酸铁锂|三元锂|固态电池|电池包|电池管理|电池回收|BMS|储能|构网|电驱|电控|三电|功率半导体|IGBT|SiC|碳化硅|特来电|特锐德|星星充电|云快充|小桔充电|新电途|蔚来|宁德时代|比亚迪|华为数字能源|华为乾崑|国家电网|南方电网|充电联盟|CCC|3C认证|碳中和|光伏|风电|绿电|电力市场|电价|电力|电网|用电|发电|电动重卡|重卡|公交电动化|能源互联网|锂电|电芯|碳酸锂|锂矿|电碳|碳市场|渗透率|乘联会|以旧换新/i;
+const EXCLUDE_KW = /金价|黄金|A股|股价|航线|钢铁业|楼市|房价|奢侈品|影视|综艺|明星|接受审查调查|被查|落马|纪律审查|监察调查|石油|油价|成品油|燃油|天然气|油气|欧佩克|OPEC|石化|冬供|白色石油|核技术|核能|轮胎|原材料|煤炭|酒后|酒驾|醉驾|驾驶证|驾照|消分|扣分|交管|交通违法|违法|犯罪|诈骗|警方|治安|刑事|拘留|事故|头盔|电动自行车|两轮|三轮|闯红灯|逆行|罚款|通报|整治|查处|违规|失信/i;
 
 const FEEDS = [
-  { u: 'http://www.chinanews.com.cn/rss/scroll-news.xml',  n: '中新网·滚动',       kind: 'rss'  },
-  { u: 'http://www.chinanews.com.cn/rss/finance.xml',      n: '中新网·财经',       kind: 'rss'  },
-  { u: 'http://www.chinanews.com.cn/rss/world.xml',        n: '中新网·国际',       kind: 'rss'  },
-  { u: 'http://www.chinanews.com.cn/rss/china.xml',        n: '中新网·国内',       kind: 'rss'  },
-  { u: 'http://www.gov.cn/pushinfo/v150203/rss.xml',       n: '中国政府网·政策',   kind: 'rss'  },
+  { u: 'https://www.chinanews.com.cn/rss/scroll-news.xml',  n: '中新网·滚动',       kind: 'rss'  },
+  { u: 'https://www.chinanews.com.cn/rss/finance.xml',      n: '中新网·财经',       kind: 'rss'  },
+  { u: 'https://www.chinanews.com.cn/rss/world.xml',        n: '中新网·国际',       kind: 'rss'  },
+  { u: 'https://www.chinanews.com.cn/rss/china.xml',        n: '中新网·国内',       kind: 'rss'  },
+  { u: 'https://www.gov.cn/pushinfo/v150203/rss.xml',       n: '中国政府网·政策',   kind: 'rss'  },
   { u: 'https://www.nea.gov.cn/xwzx/index.htm',            n: '国家能源局·要闻',   kind: 'page' },
   { u: 'https://prpq.nea.gov.cn/hyzx/',                   n: '国家能源局·子站',   kind: 'page' },
   { u: 'https://www.news.cn/auto/',                       n: '新华网·汽车',       kind: 'page' },
   { u: 'https://www.news.cn/energy/',                     n: '新华网·能源',       kind: 'page' },
   { u: 'https://www.news.cn/tech/',                       n: '新华网·科技',       kind: 'page' },
-  { u: 'http://www.ce.cn/cysc/ny/',                       n: '中国经济网·能源',   kind: 'page' },
-  { u: 'http://www.ce.cn/cysc/ny/gdxw/',                  n: '中国经济网·能源快讯', kind: 'page' },
-  { u: 'http://www.ce.cn/cysc/newmain/yc/jsxw/',          n: '中国经济网·产经',   kind: 'page' },
-  { u: 'http://www.ce.cn/',                               n: '中国经济网·首页',   kind: 'page' },
+  { u: 'https://www.ce.cn/cysc/ny/',                       n: '中国经济网·能源',   kind: 'page' },
+  { u: 'https://www.ce.cn/cysc/ny/gdxw/',                  n: '中国经济网·能源快讯', kind: 'page' },
+  { u: 'https://www.ce.cn/cysc/newmain/yc/jsxw/',          n: '中国经济网·产经',   kind: 'page' },
+  { u: 'https://www.ce.cn/',                               n: '中国经济网·首页',   kind: 'page' },
   { u: 'https://www.ndrc.gov.cn/xwdt/xwfb/',              n: '国家发展改革委',     kind: 'page' }
 ];
 
@@ -136,8 +136,8 @@ console.log(`[源] 成功 ${okSources.length}/${FEEDS.length} 个；抓到 ${fre
 if (okSources.length) console.log('[源] 成功列表:', okSources.join(' | '));
 
 if (fresh.length < 5) {
-  console.warn('[保护] 本次有效条目不足 5 条，保留原有 news.json 不覆盖，避免把数据冲空。');
-  process.exit(0);
+  console.error('[失败] 15 个源里有效条目不足 5 条（源站不可达或拒绝访问），保留原有 news.json 不覆盖；本次任务标记为失败，便于在 Actions 页面一眼看出。');
+  process.exit(1);
 }
 
 function merge(group) {
