@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:06:03.332Z",
+  "generatedAt": "2026-12-08T23:48:00.307Z",
   "sources": [
     "中新网·滚动",
     "中新网·财经",
@@ -22,6 +22,27 @@
     "industry": 30
   },
   "headline": [
+    {
+      "t": "WTT香港总决赛今日开赛 具体赛程→",
+      "u": "https://www.chinanews.com.cn/ty/2026/12-09/10745244.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-12-09",
+      "hot": 100
+    },
+    {
+      "t": "如何防中招？起底境外间谍网络勾连窃密陷阱",
+      "u": "https://www.chinanews.com.cn/gn/2026/12-09/10745241.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-12-09",
+      "hot": 100
+    },
+    {
+      "t": "俄罗斯强烈抗议：日本拟在北海道部署导弹绝不可接受",
+      "u": "https://www.chinanews.com.cn/gj/2026/12-09/10745239.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-12-09",
+      "hot": 100
+    },
     {
       "t": "12月9日新闻早报",
       "u": "https://www.chinanews.com.cn/iframe/2026/12-09/10745235.shtml",
@@ -100,70 +121,67 @@
       "hot": 100
     },
     {
-      "t": "新质生产力赋能高质量发展路径探析",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324115.shtml",
-      "src": "中国经济网·首页",
+      "t": "把平板显示与半导体工厂的“高速公路”修好筑牢",
+      "u": "http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261209_3324393.shtml",
+      "src": "中国经济网·能源快讯",
       "date": "2026-12-09",
       "hot": 80
     },
     {
-      "t": "精准施策促进城乡融合",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324113.shtml",
-      "src": "中国经济网·首页",
+      "t": "“为体验出发”带火冰雪游、避寒游",
+      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261209_3324386.shtml",
+      "src": "中国经济网·产经",
       "date": "2026-12-09",
       "hot": 80
     },
     {
-      "t": "绿色转型助非洲加快现代化进程",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324111.shtml",
-      "src": "中国经济网·首页",
+      "t": "印制电路板产业链公司纷纷赴港上市",
+      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261209_3324381.shtml",
+      "src": "中国经济网·产经",
       "date": "2026-12-09",
       "hot": 80
     },
     {
-      "t": "跳出兜底思维 成才天宽地阔",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324108.shtml",
-      "src": "中国经济网·首页",
+      "t": "16个部门印发通知开展服务业发展促就业行动",
+      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261209_3324373.shtml",
+      "src": "中国经济网·产经",
       "date": "2026-12-09",
       "hot": 80
     },
     {
-      "t": "技能人才培养路在何方——广东省建设现代技工教育体系调查",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324106.shtml",
-      "src": "中国经济网·首页",
+      "t": "五部门：到2030年乳制品产业全面提质升级",
+      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261209_3324354.shtml",
+      "src": "中国经济网·产经",
       "date": "2026-12-09",
       "hot": 80
     },
     {
-      "t": "山东泰安：场景创新拓宽机器人登山路",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324104.shtml",
-      "src": "中国经济网·首页",
-      "date": "2026-12-09",
-      "hot": 80
-    },
-    {
-      "t": "西安引资聚智添活力",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324102.shtml",
-      "src": "中国经济网·首页",
-      "date": "2026-12-09",
-      "hot": 80
-    },
-    {
-      "t": "群众呼声就是服务哨声",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324100.shtml",
-      "src": "中国经济网·首页",
-      "date": "2026-12-09",
-      "hot": 80
-    },
-    {
-      "t": "以改革增强资本市场内生动力",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324098.shtml",
-      "src": "中国经济网·首页",
+      "t": "“暖经济”点燃秋冬消费 国产取暖产品“热”销海外",
+      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261209_3324340.shtml",
+      "src": "中国经济网·产经",
       "date": "2026-12-09",
       "hot": 80
     }
   ],
   "industry": [
+    {
+      "t": "固态电池持续迈向产业化",
+      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261209_3324377.shtml",
+      "src": "中国经济网·能源",
+      "date": "2026-12-09"
+    },
+    {
+      "t": "风电企业订单集中落地",
+      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261209_3324388.shtml",
+      "src": "中国经济网·产经",
+      "date": "2026-12-09"
+    },
+    {
+      "t": "回收监管收紧 退役动力电池将有数字身份证",
+      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324338.shtml",
+      "src": "中国经济网·首页",
+      "date": "2026-12-09"
+    },
     {
       "t": "新能源汽车联合实验室揭牌",
       "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261208_3323077.shtml",
@@ -325,24 +343,6 @@
       "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261204_3320615.shtml",
       "src": "中国经济网·首页",
       "date": "2026-12-04"
-    },
-    {
-      "t": "中国电力装备提质出海 特种变压器海外订单迎来井喷增长",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261204_3319653.shtml",
-      "src": "中国经济网·首页",
-      "date": "2026-12-04"
-    },
-    {
-      "t": "铁路托起新能源汽车出海路",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261204_3319636.shtml",
-      "src": "中国经济网·首页",
-      "date": "2026-12-04"
-    },
-    {
-      "t": "全国可再生能源装机占总发电装机比重超六成",
-      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261203_3318449.shtml",
-      "src": "中国经济网·能源",
-      "date": "2026-12-03"
     }
   ]
 }
