@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:15:56.392Z",
+  "generatedAt": "2026-12-11T23:54:06.043Z",
   "sources": [
     "中新网·滚动",
     "中新网·财经",
@@ -121,49 +121,55 @@
       "hot": 100
     },
     {
-      "t": "积极有为宏观政策支持实体经济高质量发展",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261212_3328038.shtml",
-      "src": "中国经济网·首页",
+      "t": "低空产业：积蓄发展势能 释放应用潜能",
+      "u": "http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261212_3328044.shtml",
+      "src": "中国经济网·能源快讯",
       "date": "2026-12-12",
       "hot": 80
     },
     {
-      "t": "打破模型的“确定性幻觉”",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261212_3328010.shtml",
-      "src": "中国经济网·首页",
+      "t": "多家上市公司披露船舶投资计划",
+      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261212_3328066.shtml",
+      "src": "中国经济网·产经",
       "date": "2026-12-12",
       "hot": 80
     },
     {
-      "t": "中国人能飞，还能带你飞",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261212_3328009.shtml",
-      "src": "中国经济网·首页",
+      "t": "人造太阳赛道融资升温 产业链配套建设提速",
+      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261212_3328058.shtml",
+      "src": "中国经济网·产经",
       "date": "2026-12-12",
       "hot": 80
     },
     {
-      "t": "期待城市礼物带走风土人情",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261212_3328008.shtml",
-      "src": "中国经济网·首页",
+      "t": "年轻人青睐智能穿戴“三件套”",
+      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261212_3328057.shtml",
+      "src": "中国经济网·产经",
       "date": "2026-12-12",
       "hot": 80
     },
     {
-      "t": "灶上分寸不变 灶下智助走远",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261212_3328007.shtml",
-      "src": "中国经济网·首页",
+      "t": "华正新材拟斥资50亿元投资半导体封装材料领域",
+      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261212_3328053.shtml",
+      "src": "中国经济网·产经",
       "date": "2026-12-12",
       "hot": 80
     },
     {
-      "t": "性格能否成为一门生意",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261212_3328005.shtml",
-      "src": "中国经济网·首页",
+      "t": "河南出台新一代智能制造三年行动计划",
+      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261212_3328052.shtml",
+      "src": "中国经济网·产经",
       "date": "2026-12-12",
       "hot": 80
     }
   ],
   "industry": [
+    {
+      "t": "北京试点智能网联新能源汽车商业保险",
+      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261212_3328059.shtml",
+      "src": "中国经济网·首页",
+      "date": "2026-12-12"
+    },
     {
       "t": "虚拟电厂如何参与市场交易？指引来了",
       "u": "https://www.nea.gov.cn/20261211/4cd2b4cfd8e64b368cc90fd7dd6b0460/c.html",
@@ -336,12 +342,6 @@
       "t": "我国海上风电装机容量突破5000万千瓦，占全球比重超过一半",
       "u": "https://www.news.cn/energy/20261207/5a6df2f955cb482f95ffd0225e022372/c.html",
       "src": "新华网·能源",
-      "date": "2026-12-07"
-    },
-    {
-      "t": "光伏组件12月份排产预期回落至下半年低位",
-      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261207_3321647.shtml",
-      "src": "中国经济网·能源快讯",
       "date": "2026-12-07"
     }
   ]
