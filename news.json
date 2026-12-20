@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:50:46.119Z",
+  "generatedAt": "2026-12-20T23:27:18.528Z",
   "sources": [
     "中新网·滚动",
     "中新网·财经",
@@ -22,6 +22,34 @@
     "industry": 30
   },
   "headline": [
+    {
+      "t": "日本多处住宅发生火灾 已致5人死亡",
+      "u": "https://www.chinanews.com.cn/gj/2026/12-21/10752150.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-12-21",
+      "hot": 100
+    },
+    {
+      "t": "87版《红楼梦》晴雯扮演者安雯因乳腺癌扩散去世，年仅58岁",
+      "u": "https://www.chinanews.com.cn/sh/2026/12-21/10752149.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-12-21",
+      "hot": 100
+    },
+    {
+      "t": "12月21日新闻早报",
+      "u": "https://www.chinanews.com.cn/iframe/2026/12-21/10752148.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-12-21",
+      "hot": 100
+    },
+    {
+      "t": "乌军证实对克里米亚大桥发动打击 铁路运输中断",
+      "u": "https://www.chinanews.com.cn/gj/2026/12-21/10752147.shtml",
+      "src": "中新网·滚动",
+      "date": "2026-12-21",
+      "hot": 100
+    },
     {
       "t": "第18届中国经济年会举办 看2027中国经济如何蓄势跃升",
       "u": "https://www.chinanews.com.cn/cj/2026/12-21/10752146.shtml",
@@ -65,105 +93,89 @@
       "hot": 100
     },
     {
-      "t": "雨雪降温加剧，今年还是暖冬吗",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3335912.shtml",
+      "t": "从“造设备”到“建生态” 中联重科的物理AI“向新”实践",
+      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261221_3336075.shtml",
+      "src": "中国经济网·产经",
+      "date": "2026-12-21",
+      "hot": 80
+    },
+    {
+      "t": "国常会重磅部署预算管理制度改革",
+      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3336080.shtml",
       "src": "中国经济网·首页",
       "date": "2026-12-21",
       "hot": 80
     },
     {
-      "t": "AI超强解密，如何守护安全",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3335909.shtml",
+      "t": "读懂房企溢价拿地背后的考量",
+      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3336067.shtml",
       "src": "中国经济网·首页",
       "date": "2026-12-21",
       "hot": 80
     },
     {
-      "t": "“百元一日聚”为什么火了",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3335906.shtml",
+      "t": "银行密集调整理财产品规则",
+      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3336065.shtml",
       "src": "中国经济网·首页",
       "date": "2026-12-21",
       "hot": 80
     },
     {
-      "t": "“文化+”新业态蓬勃生长",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3335905.shtml",
+      "t": "中证协就修订投教评估指南征求意见",
+      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3336061.shtml",
       "src": "中国经济网·首页",
       "date": "2026-12-21",
       "hot": 80
     },
     {
-      "t": "贵阳：老城烟火里长出新消费",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3335902.shtml",
+      "t": "碳足迹从ESG披露附注走向全球贸易底层凭证",
+      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3336056.shtml",
       "src": "中国经济网·首页",
       "date": "2026-12-21",
       "hot": 80
     },
     {
-      "t": "金融长钱守护银发岁月",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3335901.shtml",
+      "t": "纳斯达克100指数调样在即 多只跨境ETF将跟随调仓",
+      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3336052.shtml",
       "src": "中国经济网·首页",
       "date": "2026-12-21",
       "hot": 80
     },
     {
-      "t": "全链条严厉打击财务造假",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3335900.shtml",
+      "t": "上证REITs系列指数今日上新 指数化投资工具再丰富",
+      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3336050.shtml",
       "src": "中国经济网·首页",
       "date": "2026-12-21",
       "hot": 80
     },
     {
-      "t": "上市公司注销式回购热度上升",
-      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3335898.shtml",
+      "t": "中国银河证券首席经济学家章俊：以制度化稳市机制筑牢资本市场内生稳定根基",
+      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3335998.shtml",
       "src": "中国经济网·首页",
       "date": "2026-12-21",
       "hot": 80
     },
     {
-      "t": "甘肃会宁震区搭建完成2200套板房",
-      "u": "https://www.chinanews.com.cn/sh/2026/12-20/10752138.shtml",
-      "src": "中新网·滚动",
-      "date": "2026-12-20",
-      "hot": 100
-    },
-    {
-      "t": "王毅会见吉尔吉斯斯坦外长库鲁巴耶夫",
-      "u": "https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml",
-      "src": "中新网·滚动",
-      "date": "2026-12-20",
-      "hot": 100
-    },
-    {
-      "t": "王毅会见乌兹别克斯坦外长赛义多夫",
-      "u": "https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml",
-      "src": "中新网·滚动",
-      "date": "2026-12-20",
-      "hot": 100
-    },
-    {
-      "t": "王毅会见哈萨克斯坦外长特列乌别尔季",
-      "u": "https://www.chinanews.com.cn/gn/2026/12-20/10752136.shtml",
-      "src": "中新网·滚动",
-      "date": "2026-12-20",
-      "hot": 100
-    },
-    {
-      "t": "内地对澳门送电量突破870亿千瓦时",
-      "u": "https://www.chinanews.com.cn/dwq/2026/12-20/10752133.shtml",
-      "src": "中新网·滚动",
-      "date": "2026-12-20",
-      "hot": 100
-    },
-    {
-      "t": "澳门青年范定的甬城“球事”",
-      "u": "https://www.chinanews.com.cn/dwq/2026/12-20/10752132.shtml",
-      "src": "中新网·滚动",
-      "date": "2026-12-20",
-      "hot": 100
+      "t": "【践行习近平经济思想调研行】潮起东营",
+      "u": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3335871.shtml",
+      "src": "中国经济网·首页",
+      "date": "2026-12-21",
+      "hot": 80
     }
   ],
   "industry": [
+    {
+      "t": "11月份全社会用电量同比增长4.3%",
+      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261221_3336089.shtml",
+      "src": "中国经济网·产经",
+      "date": "2026-12-21"
+    },
+    {
+      "t": "推动消费扩容提质 优化消费品以旧换新",
+      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261221_3336082.shtml",
+      "src": "中国经济网·产经",
+      "date": "2026-12-21"
+    },
     {
       "t": "中国首列锂电池通用集装箱专列开行",
       "u": "https://www.chinanews.com.cn/cj/2026/12-20/10752008.shtml",
@@ -330,18 +342,6 @@
       "t": "中国将核发核电零碳电力证书",
       "u": "https://www.chinanews.com.cn/gn/2026/12-17/10750612.shtml",
       "src": "中新网·国内",
-      "date": "2026-12-17"
-    },
-    {
-      "t": "中国大陆首座核电站迎来安全发电35周年",
-      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261217_3333365.shtml",
-      "src": "中国经济网·产经",
-      "date": "2026-12-17"
-    },
-    {
-      "t": "高载能产业怎样跟着绿电走",
-      "u": "https://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261217_3333124.shtml",
-      "src": "中国经济网·产经",
       "date": "2026-12-17"
     }
   ]
